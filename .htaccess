@@ -78,6 +78,9 @@ RewriteRule ^(.+?)/?$ $1.html [L]
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
   Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
   Header always set X-Frame-Options "SAMEORIGIN"
+  # HSTS: the whole site is HTTPS-only (see the canonical redirect above).
+  # One year, this host only; no includeSubDomains or preload.
+  Header always set Strict-Transport-Security "max-age=31536000"
 
   # Supporting PDFs and the local PDF viewer are useful to visitors, but are
   # not standalone search landing pages.
