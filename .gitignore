@@ -5,3 +5,4 @@ node_modules/
 .codex/
 .impeccable/
 *.log
+mass-lead-config.php

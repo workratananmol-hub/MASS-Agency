@@ -303,7 +303,46 @@ document.addEventListener("click",event=>{
   }catch{}
 });
 
-const form=document.querySelector("#contact-form");form?.addEventListener("submit",event=>{event.preventDefault();let valid=true;const fields=[...form.querySelectorAll("[required]")];fields.forEach(field=>{const error=field.parentElement.querySelector(".error");let errorMessage="";if(!field.value.trim())errorMessage="This field is required.";else if(field.type==="email"&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(field.value))errorMessage="Enter a valid email address.";field.setAttribute("aria-invalid",errorMessage?"true":"false");if(error)error.textContent=errorMessage;valid=!errorMessage&&valid});if(!valid)return;const name=form.name.value.trim(),email=form.email.value.trim(),company=form.company.value.trim(),details=form.message.value.trim(),budget=form.budget.value.trim(),body=["Name: "+name,"Email: "+email,company?"Company: "+company:null,budget?"Budget range: "+budget:null,"",details].filter(line=>line!==null).join("\n"),mailto="mailto:info@mass.llc?subject="+encodeURIComponent("Project brief from "+name)+"&body="+encodeURIComponent(body),success=document.querySelector(".success"),fallback=document.querySelector("#contact-email-fallback");if(success){success.classList.add("show");success.focus();const status=success.querySelector("p");if(status)status.textContent="Your email app will open with this brief ready for review. Send the email to share it with MASS."}if(fallback){const output=fallback.querySelector("textarea"),emailLink=fallback.querySelector("a"),copyButton=fallback.querySelector("button");if(output)output.value=body;if(emailLink)emailLink.href=mailto;if(copyButton)copyButton.onclick=async()=>{try{await navigator.clipboard.writeText(body);copyButton.textContent="Copied"}catch{if(output){output.focus();output.select()}}};fallback.hidden=false}trackMassEvent("contact_email_prepared",{method:"email_brief"});window.location.href=mailto});
+/* Contact form: send the brief to /api/lead.php (saved to the MASS lead sheet and
+   emailed to info@mass.llc). If that fails, fall back to the prepared email. */
+const form=document.querySelector("#contact-form");
+form?.addEventListener("submit",async event=>{
+  event.preventDefault();
+  let valid=true;
+  const fields=[...form.querySelectorAll("[required]")];
+  fields.forEach(field=>{const error=field.parentElement.querySelector(".error");let errorMessage="";if(!field.value.trim())errorMessage="This field is required.";else if(field.type==="email"&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(field.value))errorMessage="Enter a valid email address.";field.setAttribute("aria-invalid",errorMessage?"true":"false");if(error)error.textContent=errorMessage;valid=!errorMessage&&valid});
+  if(!valid)return;
+  const name=form.name.value.trim(),email=form.email.value.trim(),company=form.company.value.trim(),details=form.message.value.trim(),budget=form.budget.value.trim();
+  const body=["Name: "+name,"Email: "+email,company?"Company: "+company:null,budget?"Budget range: "+budget:null,"",details].filter(line=>line!==null).join("\n");
+  const mailto="mailto:info@mass.llc?subject="+encodeURIComponent("Project brief from "+name)+"&body="+encodeURIComponent(body);
+  const success=document.querySelector(".success"),fallback=document.querySelector("#contact-email-fallback"),status=document.querySelector("#lead-status"),submit=form.querySelector('[type="submit"]');
+  const params=new URLSearchParams(location.search);
+  const payload={name,email,company,budget,message:details,website:form.website?form.website.value:"",page:location.pathname,referrer:document.referrer?(()=>{try{const r=new URL(document.referrer);return r.origin+r.pathname}catch{return""}})():"",utm_source:params.get("utm_source")||"",utm_medium:params.get("utm_medium")||"",utm_campaign:params.get("utm_campaign")||""};
+  if(submit)submit.disabled=true;
+  if(status)status.textContent="Sending your brief…";
+  let sent=false;
+  try{
+    const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),15000);
+    const response=await fetch("/api/lead.php",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload),signal:controller.signal});
+    clearTimeout(timer);
+    const result=await response.json().catch(()=>({}));
+    sent=response.ok&&result.ok===true;
+  }catch{sent=false}
+  if(submit)submit.disabled=false;
+  if(sent){
+    if(status)status.textContent="";
+    if(success){const heading=success.querySelector("strong"),text=success.querySelector("p");if(heading)heading.textContent="Thanks. MASS has your brief.";if(text)text.textContent="We reply by email from info@mass.llc. For a quicker chat, message MASS on WhatsApp.";success.classList.add("show");success.focus()}
+    if(fallback)fallback.hidden=true;
+    trackMassEvent("generate_lead",{method:"contact_form",budget_range:budget||"not_given"});
+    form.reset();
+    return;
+  }
+  if(status)status.textContent="";
+  if(success){success.classList.add("show");success.focus();const text=success.querySelector("p");if(text)text.textContent="Your email app will open with this brief ready for review. Send the email to share it with MASS."}
+  if(fallback){const output=fallback.querySelector("textarea"),emailLink=fallback.querySelector("a"),copyButton=fallback.querySelector("button");if(output)output.value=body;if(emailLink)emailLink.href=mailto;if(copyButton)copyButton.onclick=async()=>{try{await navigator.clipboard.writeText(body);copyButton.textContent="Copied"}catch{if(output){output.focus();output.select()}}};fallback.hidden=false}
+  trackMassEvent("contact_email_prepared",{method:"email_brief"});
+  window.location.href=mailto;
+});
 if(!matchMedia("(prefers-reduced-motion: reduce)").matches&&navigator.hardwareConcurrency>4){document.addEventListener("pointermove",e=>{document.documentElement.style.setProperty("--mx",e.clientX+"px");document.documentElement.style.setProperty("--my",e.clientY+"px")},{passive:true})}
 const heroLiquidGrid=document.querySelector(".hero-liquid-grid");
 if(heroLiquidGrid){

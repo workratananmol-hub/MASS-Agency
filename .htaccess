@@ -75,6 +75,9 @@ RewriteRule ^(.+?)/?$ $1.html [L]
   <Files "reader.html">
     Header always set X-Robots-Tag "noindex, nofollow"
   </Files>
+  <Files "lead.php">
+    Header always set X-Robots-Tag "noindex, nofollow"
+  </Files>
 </IfModule>
 
 # Compress text-based assets when these optional Apache modules are available.
@@ -107,3 +110,8 @@ RewriteRule ^(.+?)/?$ $1.html [L]
   ExpiresByType text/css "access plus 7 days"
   ExpiresByType application/javascript "access plus 7 days"
 </IfModule>
+
+# Lead form secrets live outside public_html; refuse them if ever uploaded here.
+<FilesMatch "^mass-lead-config">
+  Require all denied
+</FilesMatch>

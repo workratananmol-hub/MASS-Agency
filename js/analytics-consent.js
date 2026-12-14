@@ -1,28 +1,43 @@
-/* Optional analytics: no Google request until a visitor opts in. */
+/* Google Analytics 4 with Consent Mode v2.
+   - Every visitor gets the tag. Until analytics is allowed, consent is "denied",
+     so GA4 sends cookieless pings only (no _ga cookies, no identifiers).
+   - Visitors in the UK, EEA and Switzerland default to denied; elsewhere the
+     default is granted, as US and Indian law allow analytics with a notice and
+     an opt-out. Region defaults are applied by Google from the visitor's IP.
+   - The choice panel opens automatically only for visitors whose browser time
+     zone is in Europe. Everyone can open it with "Privacy settings".
+   - "Decline" stops the tag completely for that browser. */
 (() => {
   'use strict';
   const measurement = 'G-S0TWT8QTLL';
   const storageKey = 'mass.analytics-choice.v1';
   const lifetime = 180 * 24 * 60 * 60 * 1000;
+  const consentRegions = ['GB', 'CH', 'AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'IS', 'LI', 'NO'];
+  const denied = { analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' };
   let loaded = false;
   let choice = null;
   let previousFocus = null;
-  window['ga-disable-' + measurement] = true;
   try {
     const saved = JSON.parse(localStorage.getItem(storageKey) || 'null');
     if (saved && ['allow', 'decline'].includes(saved.value) && Date.now() - saved.at < lifetime) choice = saved.value;
   } catch { /* Storage may be unavailable. A choice still works for this page. */ }
+  const inEuropeTimeZone = (() => {
+    try { return /^Europe\//.test(Intl.DateTimeFormat().resolvedOptions().timeZone || ''); } catch { return false; }
+  })();
   const cleanUrl = value => {
     try { const u = new URL(value); return u.origin + u.pathname; } catch { return ''; }
   };
-  const enable = () => {
+  const load = () => {
     if (loaded) return;
     loaded = true;
     window['ga-disable-' + measurement] = false;
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () { window.dataLayer.push(arguments); };
-    window.gtag('consent', 'default', { analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
-    window.gtag('consent', 'update', { analytics_storage: 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+    window.gtag('consent', 'default', Object.assign({}, denied, { region: consentRegions, wait_for_update: 500 }));
+    window.gtag('consent', 'default', Object.assign({}, denied, { analytics_storage: 'granted' }));
+    if (choice === 'allow') window.gtag('consent', 'update', Object.assign({}, denied, { analytics_storage: 'granted' }));
+    window.gtag('set', 'url_passthrough', false);
+    window.gtag('set', 'ads_data_redaction', true);
     window.gtag('js', new Date());
     window.gtag('config', measurement, { allow_google_signals: false, allow_ad_personalization_signals: false, page_location: cleanUrl(location.href), page_referrer: cleanUrl(document.referrer) });
     const tag = document.createElement('script');
@@ -30,6 +45,11 @@
     tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + measurement;
     document.head.append(tag);
   };
+  const grant = () => {
+    if (!loaded) { load(); return; }
+    window.gtag('consent', 'update', Object.assign({}, denied, { analytics_storage: 'granted' }));
+  };
+  window['ga-disable-' + measurement] = choice === 'decline';
   const style = document.createElement('style');
   style.textContent = `
     .mass-consent{position:fixed;inset:auto 20px 20px auto;width:min(440px,calc(100vw - 40px));padding:22px;background:#f7f6ef;color:#172b2b;border:1px solid #c6cdc5;border-radius:4px;box-shadow:0 8px 40px #0002;z-index:10050;font:15px/1.5 "Instrument Sans",Arial,sans-serif}
@@ -46,7 +66,7 @@
   panel.setAttribute('aria-labelledby', 'mass-consent-title');
   panel.setAttribute('role', 'dialog');
   panel.setAttribute('aria-modal', 'false');
-  panel.innerHTML = '<h2 id="mass-consent-title">Optional analytics</h2><p>May we use Google Analytics to understand visits? The site works without it. Your choice is saved for 180 days when browser storage is available. <a href="/privacy">Privacy policy</a></p><div class="mass-consent-actions"><button type="button" data-choice="allow">Allow analytics</button><button type="button" data-choice="decline">Decline analytics</button></div>';
+  panel.innerHTML = '<h2 id="mass-consent-title">Analytics cookies</h2><p>May we use Google Analytics cookies to understand visits? In the UK and EU, Google Analytics runs without cookies or identifiers until you allow it. Decline turns it off for this browser. Your choice is saved for 180 days when browser storage is available. <a href="/privacy">Privacy policy</a></p><div class="mass-consent-actions"><button type="button" data-choice="allow">Allow analytics</button><button type="button" data-choice="decline">Decline analytics</button></div>';
   const opener = document.createElement('button');
   opener.type = 'button';
   opener.className = 'mass-consent-open';
@@ -79,7 +99,7 @@
     choice = button.dataset.choice;
     try { localStorage.setItem(storageKey, JSON.stringify({ value: choice, at: Date.now() })); } catch {}
     hide();
-    if (choice === 'allow') enable();
+    if (choice === 'allow') grant();
     else {
       window['ga-disable-' + measurement] = true;
       clearAnalyticsCookies();
@@ -89,6 +109,7 @@
   panel.addEventListener('keydown', event => { if (event.key === 'Escape' && choice) { hide(); opener.focus(); } });
   opener.addEventListener('click', () => panel.hidden ? show(true) : hide());
   document.body.append(panel, opener);
-  panel.hidden = !!choice;
-  if (choice === 'allow') enable();
+  panel.hidden = !!choice || !inEuropeTimeZone;
+  opener.setAttribute('aria-expanded', String(!panel.hidden));
+  if (choice !== 'decline') load();
 })();

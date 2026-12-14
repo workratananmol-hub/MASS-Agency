@@ -10,4 +10,4 @@ See [SEO_DEPLOYMENT.md](SEO_DEPLOYMENT.md) for upload instructions, canonical re
 
 MIMS is in development and replaces AIMEE at `/mims`. The initial release is CBSE Classes 9–10 mathematics taught in English, including Class 10 Basic and Standard. Other subject examples illustrate future vision. `/campus` covers AI seminars and masterclasses.
 
-Contact, Campus and MIMS forms prepare email requests with copyable fallback text. They do not submit to a lead database or confirm that a message has been sent. Optional Google Analytics loads only after a visitor opts in using Privacy settings.
+The Contact form posts to `/api/lead.php`, which saves each lead to the "MASS Website Leads" Google Sheet and emails info@mass.llc; if that fails it falls back to the prepared email. Setup: [integrations/LEADS_SETUP.md](integrations/LEADS_SETUP.md). Campus and MIMS forms still prepare email requests. WhatsApp and the optional booking button are configured at the top of `js/mass-contact-actions.js`. Google Analytics uses Consent Mode: cookieless until a visitor allows it in the UK, EEA and Switzerland, cookies by default elsewhere, and off for anyone who declines.
