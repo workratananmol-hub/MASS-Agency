@@ -26,7 +26,7 @@ SaaS products, internal tools, client portals, APIs, and AI-enabled applications
 
 ### AI agent development.
 
-Tool-using AI systems for work that genuinely needs interpretation, branching decisions, retrieval, and approved actions—not just a chatbot with a new label. [Explore AI agents](https://mass.llc/agentic-ai).
+Tool-using AI systems for work that genuinely needs interpretation, branching decisions, retrieval, and approved actions—not just a chatbot with a new label. [Explore AI agents](https://mass.llc/agentic-ai), [WhatsApp AI agents](https://mass.llc/whatsapp-ai-agent), [AI voice agents](https://mass.llc/ai-voice-agent) and [n8n automation](https://mass.llc/n8n-automation).
 
 ### Technical handover.
 
