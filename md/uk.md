@@ -1,6 +1,6 @@
 ---
 title: "AI Automation & Software Development for UK and European Businesses | MASS"
-description: "MASS builds AI automation, WhatsApp and voice AI agents, n8n workflows, websites and custom software for companies in the UK and Europe, delivered remotely with calls in UK business hours."
+description: "MASS builds AI automation, WhatsApp and voice AI agents, n8n workflows, websites and custom software for companies in the UK and Europe, delivered remotely by a team in India."
 canonical: https://mass.llc/uk
 ---
 
@@ -38,9 +38,9 @@ SaaS products, internal tools, client portals, APIs and AI-enabled applications.
 
 For UK and European teams
 
-## Where automation and AI agents pay back first.
+## Where UK teams usually start.
 
-MASS works with UK and European companies remotely, in English. MASS has built and delivered WhatsApp agents, AI voice agents and n8n workflow systems for client businesses. The rows below are where that work usually starts.
+MASS works with UK and European companies remotely, in English. MASS has built and delivered WhatsApp agents, AI voice agents and n8n workflow systems for client businesses. These are the requests that come up most.
 
 ### Professional services
 
@@ -114,9 +114,9 @@ WhatsApp templates, opt-in and outbound calling are set up to follow the platfor
 
 Refunds, contracts, payments and other high-impact actions can stay behind an explicit review step.
 
-### Business hours
+### Time zones
 
-Calls and reviews are scheduled within UK and central European business hours.
+India is four and a half to five and a half hours ahead of the UK, so a UK morning is the MASS team’s afternoon. Call times are agreed with you.
 
 ### Ownership
 
@@ -124,7 +124,7 @@ Repositories, domains, accounts, numbers and documentation stay with the client 
 
 ## UK and Europe questions, answered clearly.
 
-Location, data, working hours and how to start.
+Location, data, time zones and how to start.
 
 [Discuss a UK or EU project Talk to MASS](https://mass.llc/contact)
 
@@ -142,7 +142,7 @@ Data access, storage location, retention and vendors are mapped during discovery
 
 ###
 
-Calls, reviews and launches are scheduled within UK and central European business hours.
+India is four and a half to five and a half hours ahead of the UK, depending on the time of year. UK mornings overlap the MASS team’s working afternoon, and call times are agreed with each client.
 
 ###
 

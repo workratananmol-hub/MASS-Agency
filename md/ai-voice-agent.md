@@ -32,7 +32,7 @@ Hands the caller to the right person or team with context when the case needs a 
 
 ### Call summaries.
 
-Writes a summary and next step for every call so nothing is lost between shifts.
+Writes a summary and next step for every call so the team can see what each caller needed.
 
 ### Outbound callbacks.
 
@@ -40,7 +40,7 @@ Calls back people who asked for it, such as missed-call returns and appointment 
 
 Who it suits
 
-## Businesses that lose money to missed calls.
+## Businesses with more calls than people to answer them.
 
 MASS has built and delivered WhatsApp agents, AI voice agents and n8n workflow systems for client businesses. A voice agent fits best where calls follow a few repeating patterns.
 
@@ -96,9 +96,9 @@ Immediate qualification and handover to a salesperson.
 
 How MASS builds it
 
-## Natural on the call, controlled behind it.
+## What goes into a voice agent.
 
-A voice agent combines a phone number, speech recognition, a language model, a natural voice and tool calls to your systems. MASS tests response speed, interruptions and accents on real call scripts before launch.
+A voice agent combines a phone number, speech recognition, a language model, a synthetic voice and tool calls to your systems. MASS tests response speed, interruptions and accents on real call scripts before launch.
 
 ### Phone number
 
@@ -132,11 +132,11 @@ What it is, how it sounds, transfers and setup.
 
 ###
 
-It is software that answers or makes phone calls, understands speech, replies with a natural voice and takes actions such as booking an appointment or creating a CRM record.
+It is software that answers or makes phone calls, understands speech, replies with a synthetic voice and takes actions such as booking an appointment or creating a CRM record.
 
 ###
 
-Current voices sound natural, and the voice, speed and wording are chosen and tested with you before launch. Response speed and handling interruptions are tested on real calls.
+Modern AI voices are close to human speech, though callers can sometimes tell. The voice, speed and wording are picked with you and tested on sample calls before launch, including how fast it replies and how it handles being interrupted.
 
 ###
 

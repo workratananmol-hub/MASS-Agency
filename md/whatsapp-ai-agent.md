@@ -42,7 +42,7 @@ Who it suits
 
 ## Businesses where customers already message on WhatsApp.
 
-MASS has built and delivered WhatsApp agents, AI voice agents and n8n workflow systems for client businesses. A WhatsApp agent pays back fastest where the same questions arrive every day.
+MASS has built and delivered WhatsApp agents, AI voice agents and n8n workflow systems for client businesses. It suits businesses that get the same questions every day.
 
 ### Clinics and healthcare providers
 

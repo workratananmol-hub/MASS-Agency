@@ -30,7 +30,7 @@
 ## Markets
 
 - [United States](https://mass.llc/usa): AI automation, web development, custom software, and AI agent development for U.S. organizations.
-- [United Kingdom and Europe](https://mass.llc/uk): remote delivery for UK and European companies, with calls in UK business hours.
+- [United Kingdom and Europe](https://mass.llc/uk): remote delivery for UK and European companies.
 - [India](https://mass.llc/india): delivery for companies in India, in person in Bengaluru, Hyderabad and Vijayawada and remote elsewhere.
 - [United Arab Emirates](https://mass.llc/uae): remote delivery for UAE companies.
 
