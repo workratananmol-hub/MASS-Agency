@@ -1,0 +1,63 @@
+name: Publish production branch
+
+# Hostinger's Git deploy serves the connected branch as-is, with no build step.
+# This job turns each push to main into the same file set as the release ZIP
+# (pages, .htaccess, .well-known, api, assets, css, js, crawl files only) and
+# commits it to the `production` branch, which Hostinger deploys.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-production
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Install
+        run: npm ci
+      - name: Validate site and references
+        run: npm run seo:audit
+      - name: Build release package
+        env:
+          PYTHON: python3
+        run: npm run package:release
+      - name: Commit package to production branch
+        run: |
+          set -euo pipefail
+          zip_file=$(ls ../../output/MASS-*.zip | head -n 1)
+          worktree="$RUNNER_TEMP/production"
+          if git show-ref --verify --quiet refs/remotes/origin/production; then
+            git worktree add -B production "$worktree" origin/production
+          else
+            git worktree add --detach "$worktree"
+            git -C "$worktree" checkout -q --orphan production
+          fi
+          git -C "$worktree" rm -rfq --ignore-unmatch .
+          git -C "$worktree" clean -fdxq
+          unzip -q "$zip_file" -d "$worktree"
+          git -C "$worktree" add -A
+          if git -C "$worktree" diff --cached --quiet; then
+            echo "Production branch already matches main."
+            exit 0
+          fi
+          git -C "$worktree" -c user.name="github-actions[bot]" \
+            -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -qm "Release ${GITHUB_SHA::12} from main"
+          git -C "$worktree" push origin production

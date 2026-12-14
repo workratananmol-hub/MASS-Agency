@@ -2,6 +2,12 @@
 
 This branch is the deployable SEO integration branch for `mass.llc`. The final archive is made for a Hostinger Apache document root: its files must sit directly in the document root, including `.htaccess` and `.well-known`.
 
+## Git deploy (Hostinger)
+
+Hostinger's Git deploy serves the connected branch as-is and runs no build. Connect Hostinger to the `production` branch, never `main`. The `Publish production branch` workflow runs on every push to `main`: it runs `npm run seo:audit`, builds the release package and commits exactly those files to `production`, which Hostinger then deploys. If the audit fails, nothing reaches `production`.
+
+The leads settings file `mass-lead-config.php` sits one level above `public_html`, so deploys never touch it.
+
 ## Pre-deploy checks
 
 1. Run `npm ci`.
