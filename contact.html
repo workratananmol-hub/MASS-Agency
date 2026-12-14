@@ -31,13 +31,13 @@
     <meta name="twitter:image" content="https://mass.llc/assets/og-home.png">
     <meta name="twitter:image:alt" content="MASS — Web development and agentic AI studio in Herndon, Virginia">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="css/style.css?v=20261024-release8">
+    <link rel="stylesheet" href="css/style.css?v=20261110-release9">
     <link rel="stylesheet" href="/css/mass-navigation.css?v=20261024-release8">
     <script type="application/ld+json">
         {"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://mass.llc/","name":"MASS","legalName":"MASS LLC","url":"https://mass.llc/","email":"info@mass.llc","telephone":["+1-540-488-7038","+91-7483509091"],"image":"https://mass.llc/assets/og-home.png","logo":"https://mass.llc/favicon.svg","foundingDate":"2022","address":{"@type":"PostalAddress","streetAddress":"205 Van Buren St, Ste 120","addressLocality":"Herndon","addressRegion":"VA","postalCode":"20170","addressCountry":"US"},"areaServed":[{"@type":"Country","name":"United States"},{"@type":"Country","name":"United Kingdom"},{"@type":"Country","name":"United Arab Emirates"},{"@type":"Place","name":"Middle East"},{"@type":"Country","name":"India"}],"contactPoint":{"@type":"ContactPoint","contactType":"sales","email":"info@mass.llc","telephone":["+1-540-488-7038","+91-7483509091"],"areaServed":["US","IN","AE"],"availableLanguage":"English"},"sameAs":["https://www.linkedin.com/company/mass-growth-partner/","https://www.instagram.com/ma_software_solutions/","https://www.threads.com/@ma_software_solutions"],"founder":{"@type":"Person","name":"Anmol Ratan","sameAs":["https://www.linkedin.com/in/ratananmol","https://x.com/anmol_rata92354","https://www.reddit.com/user/Ratan_Anmol1094/"]}},{"@type":"ContactPage","@id":"https://mass.llc/contact","url":"https://mass.llc/contact","name":"Contact MASS About Your Project","description":"Contact MASS LLC in Herndon, Virginia about a website, web application, or agentic AI project.","isPartOf":{"@id":"https://mass.llc/"},"about":{"@id":"https://mass.llc/"},"mainEntity":{"@id":"https://mass.llc/"},"breadcrumb":{"@id":"https://mass.llc/contact#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://mass.llc/contact#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://mass.llc/"},{"@type":"ListItem","position":2,"name":"Contact","item":"https://mass.llc/contact"}]}]}
     </script>
     <script src="/js/mass-navigation.js?v=20261024-release8" defer></script>
-    <script src="js/script.js?v=20261024-release8" defer></script>
+    <script src="js/script.js?v=20261110-release10" defer></script>
   <link rel="stylesheet" href="/css/mass-cursor.css?v=20261024-release8">
   <script src="/js/mass-cursor.js?v=20261024-release8" defer></script>
 </head>
@@ -129,20 +129,20 @@
                 <p>MASS is based in Herndon, Virginia, and works with clients beyond the local area.</p>
             </aside>
             <div class="contact-form-wrapper" style="margin-top: 7rem;">
-                <form id="contact-form" novalidate>
+                <form id="contact-form" novalidate toolname="contact_mass" tooldescription="Send a project brief to MASS LLC (web development, custom software, AI automation or AI agents). The brief goes to info@mass.llc; if sending fails, the visitor&#39;s email app opens with the brief ready to send.">
                     <div class="lead-hp" aria-hidden="true"><label for="website">Leave this field empty</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
-                    <div class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name"
+                    <div class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" toolparamdescription="Full name of the person asking."
                             required><span class="error" role="status"></span></div>
-                    <div class="field"><label for="email">Work email</label><input id="email" name="email" type="email"
+                    <div class="field"><label for="email">Work email</label><input id="email" name="email" type="email" toolparamdescription="Work email address MASS should reply to."
                             autocomplete="email" required><span class="error" role="status"></span></div>
-                    <div class="field"><label for="company">Company</label><input id="company" name="company"
+                    <div class="field"><label for="company">Company</label><input id="company" name="company" toolparamdescription="Company or organisation name (optional)."
                             autocomplete="organization"><span class="error" role="status"></span></div>
                     <div class="field"><label for="message">The problem and the outcome you need</label><textarea
-                            id="message" name="message" required
+                            id="message" name="message" required toolparamdescription="The problem, the outcome needed, systems involved and any timing."
                             placeholder="What is broken or missing, what success looks like, which systems are involved, and any timing you already know."></textarea><span
                             class="error" role="status"></span></div>
                     <div class="field"><label for="budget">Budget range (optional)</label><select id="budget"
-                            name="budget">
+                            name="budget" toolparamdescription="Optional budget range in US dollars.">
                             <option value="">Select a range</option>
                             <option>Under $15,000</option>
                             <option>$15,000–$50,000</option>
@@ -272,6 +272,6 @@
             </div>
         </div>
     </footer>
-</body>
+<script src="/js/webmcp.js?v=20261112-agent1" defer></script></body>
 
 </html>
