@@ -6,7 +6,7 @@ canonical: https://mass.llc/india
 
 # AI automation, web & software development for companies in India.
 
-MASS helps Indian startups, SMBs, technology businesses, and operations-heavy teams replace manual work, improve digital journeys, and build software they can own. Delivery is remote through MASS LLC, a U.S.-registered company.
+MASS helps Indian startups, SMBs, technology businesses, and operations-heavy teams replace manual work, improve digital journeys, and build software they can own. MASS works with clients across India from Bengaluru first, then Hyderabad and Vijayawada, and meets clients in person in those cities.
 
 MASS product / in development
 
@@ -32,7 +32,7 @@ SaaS products, internal tools, client portals, APIs, and AI-enabled applications
 
 ### AI agent development.
 
-Tool-using AI systems for work that genuinely needs interpretation, branching decisions, retrieval, and approved actions—not just a chatbot with a new label. [Explore AI agents](https://mass.llc/agentic-ai).
+Tool-using AI systems for work that genuinely needs interpretation, branching decisions, retrieval, and approved actions—not just a chatbot with a new label. [Explore AI agents](https://mass.llc/agentic-ai), [WhatsApp AI agents](https://mass.llc/whatsapp-ai-agent), [AI voice agents](https://mass.llc/ai-voice-agent) and [n8n automation](https://mass.llc/n8n-automation).
 
 ### Technical handover.
 
@@ -42,7 +42,7 @@ For teams in India
 
 ## When a lean technical partner is more useful than a large vendor bench.
 
-MASS offers remote AI automation, web, and software development services to organizations in India. The company does not represent an Indian office on this site; the engagement is delivered as an international client relationship with a U.S.-registered company.
+MASS offers AI automation, WhatsApp and voice AI agents, n8n workflows, web and software development to organizations in India. Bengaluru is the main city for in-person work, followed by Hyderabad and Vijayawada; clients elsewhere in India are served remotely. MASS LLC itself is registered in Herndon, Virginia.
 
 ### Startups and founder-led companies
 
@@ -118,11 +118,11 @@ Hosting, model/API usage, software subscriptions, and optional support are separ
 
 Location, delivery, scope, pricing, ownership, and how to start.
 
-[Discuss a India project Talk to MASS](https://mass.llc/contact)
+[Discuss an India project Talk to MASS](https://mass.llc/contact)
 
 ###
 
-MASS does not present an Indian office on this website. MASS LLC is headquartered in Herndon, Virginia and offers remote project delivery to organizations in India.
+MASS works with clients across India and meets them in person in Bengaluru first, then Hyderabad and Vijayawada. Clients in other cities are served remotely. MASS LLC is registered in Herndon, Virginia.
 
 ###
 
@@ -138,9 +138,9 @@ Pricing is based on scope, complexity, integrations, timeline, and support rathe
 
 Delivery note
 
-## Remote by design. Clear about where MASS is based.
+## Bengaluru, Hyderabad and Vijayawada. Remote everywhere else in India.
 
-[Start a India project ↗](https://mass.llc/contact)
+[Start an India project ↗](https://mass.llc/contact)
 
 ---
 

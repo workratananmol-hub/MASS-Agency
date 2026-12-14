@@ -17,7 +17,7 @@ MASS LLC is a web development and agentic AI studio based in Herndon, Virginia. 
 
 **What is MASS?** MASS (MASS LLC) is an AI automation, web development and software development company founded in 2022 and based in Herndon, Virginia. It builds AI agents, workflow automation, custom software and websites for startups and growing businesses in the United States, the United Kingdom, the UAE and India, and works with clients remotely.
 
-MASS LLC is a privately held studio, U.S.-registered and headquartered at 205 Van Buren St, Ste 120, Herndon, VA 20170. From that Northern Virginia base we work with clients in the Washington, D.C. area, elsewhere in the [United States](https://mass.llc/usa), and internationally—including remote engagements for organizations in [India](https://mass.llc/india) and the [UAE](https://mass.llc/uae).
+MASS LLC is a privately held studio, U.S.-registered and headquartered at 205 Van Buren St, Ste 120, Herndon, VA 20170. From that Northern Virginia base we work with clients in the Washington, D.C. area, elsewhere in the [United States](https://mass.llc/usa), and internationally—including remote engagements for organizations in the [UK and Europe](https://mass.llc/uk), [India](https://mass.llc/india) and the [UAE](https://mass.llc/uae).
 
 The company’s public LinkedIn profile describes MASS as an AI-first development studio building AI agents, automation systems, and custom web applications for startups and scaling businesses across the US and Europe. The work itself is narrower and more concrete: websites, web applications, workflow automation, and agentic AI systems that run inside a real operation.
 

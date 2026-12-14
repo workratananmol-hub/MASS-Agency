@@ -14,6 +14,9 @@
 - [Web development](https://mass.llc/web-development): custom business websites and web applications.
 - [Custom software development](https://mass.llc/software-development): web apps, SaaS products, internal tools, portals, APIs, and AI-enabled software.
 - [AI agent development](https://mass.llc/agentic-ai): agentic systems designed to act, collaborate, and deliver outcomes.
+- [WhatsApp AI agents](https://mass.llc/whatsapp-ai-agent): WhatsApp agents on the official WhatsApp Business Platform that answer enquiries, qualify leads, book appointments and hand over to a person.
+- [AI voice agents](https://mass.llc/ai-voice-agent): AI phone agents that answer calls, book appointments, transfer to a person and log calls to the CRM.
+- [n8n workflow automation](https://mass.llc/n8n-automation): self-hosted n8n setup on client-owned servers and n8n workflow builds with AI steps and approvals.
 - [Pricing and engagement guide](https://mass.llc/pricing): how MASS scopes and prices AI automation, web development, and custom software work.
 
 ## Products and programmes
@@ -27,7 +30,8 @@
 ## Markets
 
 - [United States](https://mass.llc/usa): AI automation, web development, custom software, and AI agent development for U.S. organizations.
-- [India](https://mass.llc/india): remote, founder-led delivery for companies in India.
+- [United Kingdom and Europe](https://mass.llc/uk): remote delivery for UK and European companies.
+- [India](https://mass.llc/india): delivery for companies in India, in person in Bengaluru, Hyderabad and Vijayawada and remote elsewhere.
 - [United Arab Emirates](https://mass.llc/uae): remote delivery for UAE companies.
 
 ## Company and policies
