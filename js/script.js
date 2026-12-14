@@ -312,12 +312,12 @@ form?.addEventListener("submit",async event=>{
   const fields=[...form.querySelectorAll("[required]")];
   fields.forEach(field=>{const error=field.parentElement.querySelector(".error");let errorMessage="";if(!field.value.trim())errorMessage="This field is required.";else if(field.type==="email"&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(field.value))errorMessage="Enter a valid email address.";field.setAttribute("aria-invalid",errorMessage?"true":"false");if(error)error.textContent=errorMessage;valid=!errorMessage&&valid});
   if(!valid)return;
-  const name=form.name.value.trim(),email=form.email.value.trim(),company=form.company.value.trim(),details=form.message.value.trim(),budget=form.budget.value.trim();
-  const body=["Name: "+name,"Email: "+email,company?"Company: "+company:null,budget?"Budget range: "+budget:null,"",details].filter(line=>line!==null).join("\n");
+  const name=form.name.value.trim(),email=form.email.value.trim(),company=form.company.value.trim(),details=form.message.value.trim(),budget=form.budget.value.trim(),foundUs=form.found_us?form.found_us.value.trim():"";
+  const body=["Name: "+name,"Email: "+email,company?"Company: "+company:null,budget?"Budget range: "+budget:null,foundUs?"Found MASS via: "+foundUs:null,"",details].filter(line=>line!==null).join("\n");
   const mailto="mailto:info@mass.llc?subject="+encodeURIComponent("Project brief from "+name)+"&body="+encodeURIComponent(body);
   const success=document.querySelector(".success"),fallback=document.querySelector("#contact-email-fallback"),status=document.querySelector("#lead-status"),submit=form.querySelector('[type="submit"]');
   const params=new URLSearchParams(location.search);
-  const payload={name,email,company,budget,message:details,website:form.website?form.website.value:"",page:location.pathname,referrer:document.referrer?(()=>{try{const r=new URL(document.referrer);return r.origin+r.pathname}catch{return""}})():"",utm_source:params.get("utm_source")||"",utm_medium:params.get("utm_medium")||"",utm_campaign:params.get("utm_campaign")||""};
+  const payload={name,email,company,budget,found_us:foundUs,message:details,website:form.website?form.website.value:"",page:location.pathname,referrer:document.referrer?(()=>{try{const r=new URL(document.referrer);return r.origin+r.pathname}catch{return""}})():"",utm_source:params.get("utm_source")||"",utm_medium:params.get("utm_medium")||"",utm_campaign:params.get("utm_campaign")||""};
   if(submit)submit.disabled=true;
   if(status)status.textContent="Sending your brief…";
   let sent=false;
@@ -333,7 +333,7 @@ form?.addEventListener("submit",async event=>{
     if(status)status.textContent="";
     if(success){const heading=success.querySelector("strong"),text=success.querySelector("p");if(heading)heading.textContent="Thanks. MASS has your brief.";if(text)text.textContent="We reply by email from info@mass.llc. For a quicker chat, message MASS on WhatsApp.";success.classList.add("show");success.focus()}
     if(fallback)fallback.hidden=true;
-    trackMassEvent("generate_lead",{method:"contact_form",budget_range:budget||"not_given"});
+    trackMassEvent("generate_lead",{method:"contact_form",budget_range:budget||"not_given",found_us:foundUs||"not_given"});
     form.reset();
     return;
   }

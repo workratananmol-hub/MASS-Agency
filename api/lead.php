@@ -72,6 +72,7 @@ $lead = [
     'email' => field($input, 'email', 254),
     'company' => field($input, 'company', 160),
     'budget' => field($input, 'budget', 40),
+    'found_us' => field($input, 'found_us', 80),
     'message' => field($input, 'message', 5000),
     'page' => field($input, 'page', 200),
     'referrer' => field($input, 'referrer', 300),
@@ -87,6 +88,10 @@ if ($lead['name'] === '' || $lead['message'] === '' || !filter_var($lead['email'
 }
 if (!in_array($lead['budget'], $budgets, true)) {
     $lead['budget'] = '';
+}
+$foundUsOptions = ['', 'Google search', 'AI assistant (ChatGPT, Gemini, Claude or similar)', 'LinkedIn', 'Instagram', 'Referral from someone', 'Other'];
+if (!in_array($lead['found_us'], $foundUsOptions, true)) {
+    $lead['found_us'] = '';
 }
 
 // Simple rate limit: 5 submissions per IP per 10 minutes.
@@ -133,6 +138,7 @@ $body = implode("\n", [
     'Email: ' . $lead['email'],
     'Company: ' . $lead['company'],
     'Budget: ' . $lead['budget'],
+    'Found us via: ' . $lead['found_us'],
     'Page: ' . $lead['page'],
     'Referrer: ' . $lead['referrer'],
     'UTM: ' . trim($lead['utm_source'] . ' / ' . $lead['utm_medium'] . ' / ' . $lead['utm_campaign'], ' /'),
