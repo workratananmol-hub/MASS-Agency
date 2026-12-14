@@ -21,7 +21,7 @@ archive, manifest_path, root = sys.argv[1:]
 with open(manifest_path, encoding="utf-8") as stream: manifest = json.load(stream)
 records = {item['path']: item for item in manifest['entries']}
 allowed_root = {'.htaccess','404.html','500.html','favicon.svg','llms.txt','manifest.webmanifest','robots.txt','sitemap.xml'}
-allowed_dirs = {'.well-known','api','assets','css','js'}
+allowed_dirs = {'.well-known','api','assets','css','js','md'}
 with zipfile.ZipFile(archive) as z:
     bad_crc = z.testzip()
     if bad_crc: raise SystemExit('CRC validation failed: ' + bad_crc)
