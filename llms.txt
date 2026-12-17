@@ -1,12 +1,12 @@
 # MASS
 
 > Canonical site: https://mass.llc/
-> Contact: [info@mass.llc](mailto:info@mass.llc) | United States: +1 540 488 7038 | India: +91 7483509091
-> Address: 205 Van Buren St, Ste 120, Herndon, VA 20170, United States
+> Contact: [info@mass.llc](mailto:info@mass.llc) | [work.ratananmol@gmail.com](mailto:work.ratananmol@gmail.com) | United States: +1 540 488 7038 | India: +91 7483509091
+> Registered address: MASS, 3rd Floor, Shahina Complex, Ashiana - Digha Rd, Phulwari, Patna, Bihar 800014, India
 > Serves: United States, United Kingdom, United Arab Emirates and the Middle East, India
 > Markdown: each page below is also available as Markdown. Append `.md` to its path (for example `/pricing.md`; the homepage is `/index.md`) or request the page with `Accept: text/markdown`.
 
-[MASS](https://mass.llc/) is a Herndon, Virginia-based studio that builds AI automation, websites, custom software, AI agents, and education-focused product experiences. This is a concise, human-readable directory of the public canonical pages on mass.llc. It supplements ordinary web crawling and does not control robots access, indexing, training, ranking, or citations. For current details, use the linked canonical page and visible site content.
+[MASS](https://mass.llc/) is a studio registered in Patna, India, that builds AI automation, websites, custom software, AI agents, and education-focused product experiences. This is a concise, human-readable directory of the public canonical pages on mass.llc. It supplements ordinary web crawling and does not control robots access, indexing, training, ranking, or citations. For current details, use the linked canonical page and visible site content.
 
 ## Services
 
@@ -39,8 +39,8 @@
 - [About MASS](https://mass.llc/about)
 - [Contact MASS](https://mass.llc/contact)
 - [Insights](https://mass.llc/blog)
-- [Website terms](https://mass.llc/terms)
-- [Privacy policy](https://mass.llc/privacy)
+- [Terms of service](https://mass.llc/terms)
+- [Privacy policy](https://mass.llc/privacy-policy)
 
 ## Selected work
 

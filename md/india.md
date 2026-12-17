@@ -42,7 +42,7 @@ For teams in India
 
 ## When a lean technical partner is more useful than a large vendor bench.
 
-MASS offers AI automation, WhatsApp and voice AI agents, n8n workflows, web and software development to organizations in India. Bengaluru is the main city for in-person work, followed by Hyderabad and Vijayawada; clients elsewhere in India are served remotely. MASS LLC itself is registered in Herndon, Virginia.
+MASS offers AI automation, WhatsApp and voice AI agents, n8n workflows, web and software development to organizations in India. Bengaluru is the main city for in-person work, followed by Hyderabad and Vijayawada; clients elsewhere in India are served remotely. MASS itself is registered in Patna, Bihar.
 
 ### Startups and founder-led companies
 
@@ -122,7 +122,7 @@ Location, delivery, scope, pricing, ownership, and how to start.
 
 ###
 
-MASS works with clients across India and meets them in person in Bengaluru first, then Hyderabad and Vijayawada. Clients in other cities are served remotely. MASS LLC is registered in Herndon, Virginia.
+MASS works with clients across India and meets them in person in Bengaluru first, then Hyderabad and Vijayawada. Clients in other cities are served remotely. MASS is registered in Patna, Bihar.
 
 ###
 

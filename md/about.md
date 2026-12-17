@@ -1,23 +1,23 @@
 ---
-title: "About MASS LLC | Herndon, Virginia Web & Agentic AI Studio"
-description: "MASS LLC is a web development and agentic AI studio in Herndon, Virginia. Read who we are, how we work, selected completed work, and official contact details."
+title: "About MASS | Web & Agentic AI Studio"
+description: "MASS is a web development and agentic AI studio registered in Patna, India. Read who we are, how we work, selected completed work, and official contact details."
 canonical: https://mass.llc/about
 ---
 
 # Websites
 and AI,
 built in
-Herndon.
+India.
 
-MASS LLC is a web development and agentic AI studio based in Herndon, Virginia. We design and ship production websites, web applications, and practical AI systems.
+MASS is a web development and agentic AI studio based in Patna, India. We design and ship production websites, web applications, and practical AI systems.
 
 [The studio →](https://mass.llc/about#studio)
 
-## A U.S. studio in Herndon, Virginia—not limited to local work.
+## A small studio in India—not limited to local work.
 
-**What is MASS?** MASS (MASS LLC) is an AI automation, web development and software development company founded in 2022 and based in Herndon, Virginia. It builds AI agents, workflow automation, custom software and websites for startups and growing businesses in the United States, the United Kingdom, the UAE and India, and works with clients remotely.
+**What is MASS?** MASS is an AI automation, web development and software development company founded in 2022 and registered in Patna, Bihar, India. It builds AI agents, workflow automation, custom software and websites for startups and growing businesses in the United States, the United Kingdom, the UAE and India, and works with clients remotely.
 
-MASS LLC is a privately held studio, U.S.-registered and headquartered at 205 Van Buren St, Ste 120, Herndon, VA 20170. From that Northern Virginia base we work with clients in the Washington, D.C. area, elsewhere in the [United States](https://mass.llc/usa), and internationally—including remote engagements for organizations in the [UK and Europe](https://mass.llc/uk), [India](https://mass.llc/india) and the [UAE](https://mass.llc/uae).
+MASS is a privately held studio registered at MASS, 3rd Floor, Shahina Complex, Ashiana - Digha Rd, Phulwari, Patna, Bihar 800014, India. We work with clients in the [United States](https://mass.llc/usa) and internationally—including remote engagements for organizations in the [UK and Europe](https://mass.llc/uk), [India](https://mass.llc/india) and the [UAE](https://mass.llc/uae).
 
 The company’s public LinkedIn profile describes MASS as an AI-first development studio building AI agents, automation systems, and custom web applications for startups and scaling businesses across the US and Europe. The work itself is narrower and more concrete: websites, web applications, workflow automation, and agentic AI systems that run inside a real operation.
 
@@ -126,17 +126,15 @@ Web work lives on the [Website](https://mass.llc/web-development) page; AI autom
 
 History, profiles, and contact
 
-## Founded in 2022. Still a small studio in Herndon.
+## Founded in 2022. Still a small studio.
 
-MASS LLC’s public company profile and site copyright both date the studio to 2022. It trades as MASS; social accounts also use MA Software Solutions. LinkedIn lists the company as privately held, headquartered in Herndon, with a team of two to ten people.
+MASS’s public company profile and site copyright both date the studio to 2022. It trades as MASS; social accounts also use MA Software Solutions. LinkedIn lists the company as privately held, with a team of two to ten people.
 
 That is the verified public record. MASS does not publish a longer origin story, award list, or headcount beyond the company profile and this site.
 
 Official contact
 
-205 Van Buren St, Ste 120
-Herndon, VA 20170
-United States
+MASS, 3rd Floor, Shahina Complex, Ashiana - Digha Rd, Phulwari, Patna, Bihar 800014, India
 
 [info@mass.llc](mailto:info@mass.llc)
 [+1 540 488 7038](tel:+15404887038)

@@ -4,19 +4,19 @@ description: "MASS builds AI automation, AI agents, custom websites, web applica
 canonical: https://mass.llc/
 ---
 
-Herndon, Virginia
+Patna, India
 AI automation, web &
 software development
 
 # AI Automation, Web & Software Development for Businesses That Need Systems That Ship
 
-MASS LLC is an AI automation, web development, and software development company based in Herndon, Virginia. We build high-performance websites, web applications, AI agents, workflow automation, and custom software that help businesses improve operations, customer experience, and growth.
+MASS is an AI automation, web development, and software development company based in Patna, India. We build high-performance websites, web applications, AI agents, workflow automation, and custom software that help businesses improve operations, customer experience, and growth.
 
 [Explore Our work ↗](https://mass.llc/web-development#web-work)
 
 ## What is MASS?
 
-MASS (MASS LLC) is an AI automation, web development and software development company founded in 2022 and based in Herndon, Virginia. It builds AI agents, workflow automation, custom software and websites for startups and growing businesses in the United States, the United Kingdom, the UAE and India, and works with clients remotely. [Contact MASS](https://mass.llc/contact).
+MASS is an AI automation, web development and software development company founded in 2022 and registered in Patna, Bihar, India. It builds AI agents, workflow automation, custom software and websites for startups and growing businesses in the United States, the United Kingdom, the UAE and India, and works with clients remotely. [Contact MASS](https://mass.llc/contact).
 
 MASS product / in development
 
@@ -80,7 +80,7 @@ MASS is a web development and AI automation agency for companies that need worki
 
 We work end-to-end across strategy, design, development and deployment, without handoffs between disconnected vendors. Our work spans production websites, a RAG-based teaching assistant, automated content and outreach systems, and AI-driven support workflows.
 
-U.S.-registered and headquartered in Herndon, Virginia, MASS serves organizations across the [USA](https://mass.llc/usa), the [UK and Europe](https://mass.llc/uk), [India](https://mass.llc/india), the [UAE](https://mass.llc/uae), and other markets that need one accountable technical partner fluent in both modern web development and agentic AI.
+Registered in Patna, India, MASS serves organizations across the [USA](https://mass.llc/usa), the [UK and Europe](https://mass.llc/uk), [India](https://mass.llc/india), the [UAE](https://mass.llc/uae), and other markets that need one accountable technical partner fluent in both modern web development and agentic AI.
 
 If you need a website that converts or an AI agent that replaces a manual process, we build it, ship it and stay accountable for the result.
 
@@ -295,7 +295,7 @@ Clear answers about working with MASS, from custom websites and AI agents to pro
 
 ###
 
-MASS LLC designs and builds websites, web applications, AI agents, and workflow automations. We begin with the business problem, then choose the design and technology needed to solve it.
+MASS designs and builds websites, web applications, AI agents, and workflow automations. We begin with the business problem, then choose the design and technology needed to solve it.
 
 ###
 
@@ -303,7 +303,7 @@ MASS works with startups and established organizations, including technology, st
 
 ###
 
-MASS LLC is based in Herndon, Virginia, United States, and can work with clients beyond the local area.
+MASS is registered at MASS, 3rd Floor, Shahina Complex, Ashiana - Digha Rd, Phulwari, Patna, Bihar 800014, India, and works with clients remotely in the United States, the United Kingdom, the UAE and India.
 
 ---
 

@@ -130,7 +130,7 @@ Location, data, time zones and how to start.
 
 ###
 
-No. MASS LLC is a U.S.-registered company headquartered in Herndon, Virginia, with its delivery team in India. UK and European projects are delivered remotely, and we say that plainly rather than invent a local office.
+No. MASS is registered in Patna, India, and its delivery team works from India. UK and European projects are delivered remotely, and we say that plainly rather than invent a local office.
 
 ###
 

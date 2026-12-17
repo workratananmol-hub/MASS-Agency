@@ -1,20 +1,21 @@
 ---
-title: "Contact MASS About Your Project | MASS LLC"
-description: "Contact MASS LLC in Herndon, Virginia about a website, web application, or agentic AI project. Email info@mass.llc or call +1 540 488 7038."
+title: "Contact MASS About Your Project | MASS"
+description: "Contact MASS about a website, web application, or agentic AI project. Email info@mass.llc or call +1 540 488 7038."
 canonical: https://mass.llc/contact
 ---
 
 # Contact MASS about your project.
 
-MASS LLC is a web development and agentic AI studio in Herndon, Virginia. Email, call, or send a brief with the problem you want solved.
+MASS is a web development and agentic AI studio registered in Patna, India. Email, call, or send a brief with the problem you want solved.
 
 Company
 
-MASS LLC
+MASS
 
 Email
 
 [info@mass.llc](mailto:info@mass.llc)
+[work.ratananmol@gmail.com](mailto:work.ratananmol@gmail.com)
 
 Phone — United States
 
@@ -28,9 +29,9 @@ WhatsApp
 
 [+91 7483509091](https://wa.me/917483509091)
 
-Location
+Registered address
 
-205 Van Buren St, Ste 120, Herndon, VA 20170, United States
+MASS, 3rd Floor, Shahina Complex, Ashiana - Digha Rd, Phulwari, Patna, Bihar 800014, India
 
 [Write a brief ↓](https://mass.llc/contact#brief)
 
@@ -40,11 +41,12 @@ How to reach MASS
 
 Company
 
-MASS LLC
+MASS
 
 Email
 
 [info@mass.llc](mailto:info@mass.llc)
+[work.ratananmol@gmail.com](mailto:work.ratananmol@gmail.com)
 
 Phone — United States
 
@@ -54,10 +56,9 @@ Phone — India
 
 [+91 7483509091](tel:+917483509091)
 
-Location
+Registered address
 
-205 Van Buren St, Ste 120, Herndon, VA 20170
-United States
+MASS, 3rd Floor, Shahina Complex, Ashiana - Digha Rd, Phulwari, Patna, Bihar 800014, India
 
 ### What helps a useful first conversation
 
@@ -74,7 +75,7 @@ Budget range is optional. It helps MASS judge fit; it is not a quote. See [how M
 
 MASS reviews whether the work is a fit, then discusses the most useful next step—usually a tighter brief, a discovery conversation, or a project-specific estimate. There is no published response-time guarantee.
 
-MASS is based in Herndon, Virginia, and works with clients beyond the local area.
+MASS is registered in Patna, Bihar, India, and works with clients remotely in other cities and countries.
 
 **Open the message to info@mass.llc.**
 

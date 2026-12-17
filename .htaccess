@@ -34,6 +34,7 @@ RewriteRule ^blog-posts/react-vs-nextjs-saas(?:\.html)?/?$ /software-development
 # The former plural blog endpoint now has a current equivalent. Keep every
 # spelling in one hop so old external links do not terminate at the 404 page.
 RewriteRule ^blogs(?:\.html)?/?$ /blog [R=301,L,NC]
+RewriteRule ^privacy(?:\.html)?/?$ /privacy-policy [R=301,L,NC]
 
 # Redirect the homepage aliases directly to the root.
 RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]

@@ -36,7 +36,7 @@ For UAE businesses
 
 ## Digital systems for markets where speed and service quality both matter.
 
-MASS offers remote AI automation, web, and software development services to companies in the United Arab Emirates. MASS does not claim a Dubai or Abu Dhabi office; the company is headquartered in Herndon, Virginia and delivers UAE engagements internationally.
+MASS offers remote AI automation, web, and software development services to companies in the United Arab Emirates. MASS does not claim a Dubai or Abu Dhabi office; the company is registered in Patna, India and delivers UAE engagements remotely.
 
 ### Real estate and property services
 
@@ -116,7 +116,7 @@ Location, delivery, scope, pricing, ownership, and how to start.
 
 ###
 
-No UAE office is represented on this website. MASS LLC is headquartered in Herndon, Virginia and offers remote delivery to UAE organizations. We prefer stating that clearly rather than creating a false local-office signal.
+No UAE office is represented on this website. MASS is registered in Patna, India and offers remote delivery to UAE organizations. We prefer stating that clearly rather than creating a false local-office signal.
 
 ###
 
