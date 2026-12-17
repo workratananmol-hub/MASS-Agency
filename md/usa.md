@@ -116,7 +116,7 @@ Location, delivery, scope, pricing, ownership, and how to start.
 
 ###
 
-No. MASS is registered in Patna, India, and works with U.S. clients remotely. The [contact page](https://mass.llc/contact) lists the registered address, email, a U.S. phone number and WhatsApp.
+No. MASS is registered in Patna, India, and works with U.S. clients remotely. The [contact page](https://mass.llc/contact) lists the registered address, email, phone and WhatsApp.
 
 ###
 

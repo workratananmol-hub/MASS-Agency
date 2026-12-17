@@ -1,6 +1,6 @@
 ---
 title: "Contact MASS About Your Project | MASS"
-description: "Contact MASS about a website, web application, or agentic AI project. Email info@mass.llc or call +1 540 488 7038."
+description: "Contact MASS about a website, web application, or agentic AI project. Email info@mass.llc or WhatsApp +91 7483509091."
 canonical: https://mass.llc/contact
 ---
 
@@ -16,10 +16,6 @@ Email
 
 [info@mass.llc](mailto:info@mass.llc)
 [work.ratananmol@gmail.com](mailto:work.ratananmol@gmail.com)
-
-Phone — United States
-
-[+1 540 488 7038](tel:+15404887038)
 
 Phone — India
 
@@ -47,10 +43,6 @@ Email
 
 [info@mass.llc](mailto:info@mass.llc)
 [work.ratananmol@gmail.com](mailto:work.ratananmol@gmail.com)
-
-Phone — United States
-
-[+1 540 488 7038](tel:+15404887038)
 
 Phone — India
 

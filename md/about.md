@@ -128,7 +128,7 @@ History, profiles, and contact
 
 ## Founded in 2022. Still a small studio.
 
-MASS’s public company profile and site copyright both date the studio to 2022. It trades as MASS; social accounts also use MA Software Solutions. LinkedIn lists the company as privately held, with a team of two to ten people.
+MASS’s public company profile and site copyright both date the studio to 2022. It trades as MASS. LinkedIn lists the company as privately held, with a team of two to ten people.
 
 That is the verified public record. MASS does not publish a longer origin story, award list, or headcount beyond the company profile and this site.
 
@@ -137,7 +137,6 @@ Official contact
 MASS, 3rd Floor, Shahina Complex, Ashiana - Digha Rd, Phulwari, Patna, Bihar 800014, India
 
 [info@mass.llc](mailto:info@mass.llc)
-[+1 540 488 7038](tel:+15404887038)
 
 ## Start with the problem.
 
