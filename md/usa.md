@@ -1,12 +1,12 @@
 ---
 title: "AI Automation & Software Development Company USA | MASS"
-description: "MASS is a Herndon, Virginia company providing AI automation, web development, custom software, and AI agent development for U.S. organizations."
+description: "MASS provides AI automation, web development, custom software, and AI agent development for U.S. organizations."
 canonical: https://mass.llc/usa
 ---
 
 # AI automation, web & software development for U.S. businesses.
 
-MASS LLC is headquartered in Herndon, Virginia and builds practical digital systems for startups, professional services, staffing, e-commerce, technology companies, and operations-heavy teams across the United States.
+MASS builds practical digital systems, delivered remotely, for startups, professional services, staffing, e-commerce, technology companies, and operations-heavy teams across the United States.
 
 Services for USA
 
@@ -34,9 +34,9 @@ Source, repositories, deployment knowledge, account ownership, and documentation
 
 U.S. delivery
 
-## Headquartered in Herndon, Virginia. Built for serious operating work.
+## Remote delivery across the U.S. Built for serious operating work.
 
-MASS LLC is U.S.-registered and headquartered in Herndon, Virginia. U.S. engagements can combine a local company relationship with founder-led delivery across design, engineering, automation, and launch.
+MASS works with U.S. clients remotely. U.S. engagements combine founder-led delivery across design, engineering, automation, and launch.
 
 ### Startups and product teams
 
@@ -82,11 +82,11 @@ Why the U.S. positioning matters
 
 ## Clear ownership, without pretending every project is local-only.
 
-The business is headquartered in Northern Virginia and works beyond the local area. MASS does not claim a nationwide office network; the value is a direct U.S. company relationship and a small team that stays close to the work.
+MASS does not claim a U.S. office. The value is a direct relationship with the founder and a small team that stays close to the work.
 
-### U.S. company
+### Direct contact
 
-MASS LLC is headquartered in Herndon, Virginia, with public contact details on the site.
+Email, phone and WhatsApp details are public on the [contact page](https://mass.llc/contact).
 
 ### Founder-led delivery
 
@@ -116,11 +116,11 @@ Location, delivery, scope, pricing, ownership, and how to start.
 
 ###
 
-Yes. MASS LLC is U.S.-registered and headquartered in Herndon, Virginia. The public contact page lists the company address, email, and U.S. phone number.
+No. MASS is registered in Patna, India, and works with U.S. clients remotely. The [contact page](https://mass.llc/contact) lists the registered address, email, a U.S. phone number and WhatsApp.
 
 ###
 
-No. Herndon is the company headquarters, not the boundary of the service area. MASS can deliver projects remotely for organizations elsewhere in the United States and internationally.
+Yes. MASS delivers projects remotely for organizations across the United States and internationally.
 
 ###
 

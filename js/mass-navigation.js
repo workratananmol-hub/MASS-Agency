@@ -35,7 +35,7 @@
     <div class="mass-menu-layer mass-menu-layer--one" aria-hidden="true"></div><div class="mass-menu-layer mass-menu-layer--two" aria-hidden="true"></div>
     <div class="mass-menu-panel"><div class="mass-menu-layout">
       <nav class="mass-menu-nav" aria-label="Full navigation"><p class="mass-menu-eyebrow">Navigate / MASS</p><ol class="mass-menu-list">${links.map(([href,label,num],i)=>`<li><a class="mass-menu-link" data-shape="${i}" href="${href}"${((href===current)||(href==="index.html"&&current===""))?' aria-current="page"':''}><span class="mass-menu-number">${num}</span><span>${label}</span><span class="mass-menu-arrow" aria-hidden="true">↗</span></a></li>`).join("")}</ol></nav>
-      <aside class="mass-menu-visual" aria-hidden="true"><p>Digital systems<br>built to move.</p><div class="mass-menu-arts">${art.map((paths,i)=>`<svg class="mass-menu-art${i===0?' is-active':''}" data-art="${i}" viewBox="0 0 210 210" fill="none">${paths}</svg>`).join("")}</div><span>Herndon, Virginia · 38.9696° N</span></aside>
+      <aside class="mass-menu-visual" aria-hidden="true"><p>Digital systems<br>built to move.</p><div class="mass-menu-arts">${art.map((paths,i)=>`<svg class="mass-menu-art${i===0?' is-active':''}" data-art="${i}" viewBox="0 0 210 210" fill="none">${paths}</svg>`).join("")}</div><span>Patna, India · 25.59° N</span></aside>
       <div class="mass-menu-meta"><a href="mailto:info@mass.llc">info@mass.llc</a><span>Web, AI and learning systems</span></div>
     </div></div>`;
   document.body.appendChild(overlay);

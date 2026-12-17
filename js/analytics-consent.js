@@ -66,7 +66,7 @@
   panel.setAttribute('aria-labelledby', 'mass-consent-title');
   panel.setAttribute('role', 'dialog');
   panel.setAttribute('aria-modal', 'false');
-  panel.innerHTML = '<h2 id="mass-consent-title">Analytics cookies</h2><p>May we use Google Analytics cookies to understand visits? In the UK and EU, Google Analytics runs without cookies or identifiers until you allow it. Decline turns it off for this browser. Your choice is saved for 180 days when browser storage is available. <a href="/privacy">Privacy policy</a></p><div class="mass-consent-actions"><button type="button" data-choice="allow">Allow analytics</button><button type="button" data-choice="decline">Decline analytics</button></div>';
+  panel.innerHTML = '<h2 id="mass-consent-title">Analytics cookies</h2><p>May we use Google Analytics cookies to understand visits? In the UK and EU, Google Analytics runs without cookies or identifiers until you allow it. Decline turns it off for this browser. Your choice is saved for 180 days when browser storage is available. <a href="/privacy-policy">Privacy policy</a></p><div class="mass-consent-actions"><button type="button" data-choice="allow">Allow analytics</button><button type="button" data-choice="decline">Decline analytics</button></div>';
   const opener = document.createElement('button');
   opener.type = 'button';
   opener.className = 'mass-consent-open';

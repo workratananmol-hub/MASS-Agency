@@ -290,7 +290,7 @@ for (const file of allHtml) {
   }
 }
 const pageSchemaTypes = new Set(["WebPage", "AboutPage", "ContactPage", "CollectionPage", "Article", "BlogPosting", "Service", "Product", "FAQPage"]);
-const validOrganisationEmails = new Set(["info@mass.llc"]);
+const validOrganisationEmails = new Set(["info@mass.llc", "work.ratananmol@gmail.com"]);
 const validOrganisationPhones = new Set(["+15404887038", "+917483509091"]);
 for (const file of publicHtml) {
   const html = read(file);
@@ -316,7 +316,7 @@ for (const file of publicHtml) {
     if (isPageNode && typeof node.url === "string" && node.url !== expected) errors.push(`${file}: page JSON-LD url must be ${expected}, found ${node.url}`);
     if (isPageNode && typeof node["@id"] === "string" && node["@id"].startsWith(siteOrigin) && !(node["@id"] === expected || node["@id"].startsWith(`${expected}#`))) errors.push(`${file}: page JSON-LD @id must identify its canonical page`);
     const isOrganisation = types.includes("Organization") || types.includes("ContactPoint");
-    if (isOrganisation && node.email && !validOrganisationEmails.has(String(node.email).toLowerCase())) errors.push(`${file}: schema email is not the approved public contact address`);
+    if (isOrganisation && node.email && !(Array.isArray(node.email) ? node.email : [node.email]).every(email => validOrganisationEmails.has(String(email).toLowerCase()))) errors.push(`${file}: schema email is not the approved public contact address`);
     const phones = Array.isArray(node.telephone) ? node.telephone : node.telephone ? [node.telephone] : [];
     for (const phone of phones) if (!validOrganisationPhones.has(normalizedPhone(phone))) errors.push(`${file}: schema telephone is not an approved public MASS phone`);
     for (const key of ["url", "@id", "item"]) {
