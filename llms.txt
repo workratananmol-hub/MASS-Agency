@@ -59,3 +59,6 @@
 - [Automating candidate screening in U.S. staffing](https://mass.llc/automating-candidate-screening-us-staffing)
 - [What the first 90 days of a SaaS MVP should prove](https://mass.llc/saas-mvp-failure)
 - [React Native vs Flutter in 2026: how to choose](https://mass.llc/react-native-vs-flutter-2026)
+- [AI receptionist for UK small businesses: what it should answer and hand back](https://mass.llc/ai-receptionist-uk)
+- [WhatsApp chatbot for a Bengaluru business: how the official setup works](https://mass.llc/whatsapp-chatbot-bengaluru)
+- [n8n vs Zapier vs Make for a small business: how to choose](https://mass.llc/n8n-vs-zapier-vs-make)
