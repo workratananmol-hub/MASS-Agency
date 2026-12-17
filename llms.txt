@@ -1,7 +1,7 @@
 # MASS
 
 > Canonical site: https://mass.llc/
-> Contact: [info@mass.llc](mailto:info@mass.llc) | [work.ratananmol@gmail.com](mailto:work.ratananmol@gmail.com) | United States: +1 540 488 7038 | India: +91 7483509091
+> Contact: [info@mass.llc](mailto:info@mass.llc) | [work.ratananmol@gmail.com](mailto:work.ratananmol@gmail.com) | India: +91 7483509091
 > Registered address: MASS, 3rd Floor, Shahina Complex, Ashiana - Digha Rd, Phulwari, Patna, Bihar 800014, India
 > Serves: United States, United Kingdom, United Arab Emirates and the Middle East, India
 > Markdown: each page below is also available as Markdown. Append `.md` to its path (for example `/pricing.md`; the homepage is `/index.md`) or request the page with `Accept: text/markdown`.
