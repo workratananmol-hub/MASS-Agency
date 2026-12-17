@@ -1,6 +1,6 @@
 ---
 title: "Insights on Web, AI Automation, and Products | MASS Blog"
-description: "Guides from MASS LLC on AI automation ROI, agents versus chatbots, process priority, candidate screening, SaaS validation, and React Native versus Flutter."
+description: "Guides from MASS on AI automation ROI, agents versus chatbots, process priority, candidate screening, SaaS validation, and React Native versus Flutter."
 canonical: https://mass.llc/blog
 ---
 
@@ -9,7 +9,7 @@ MASS journal
 # Thinking
 for the work ahead.
 
-These are working notes from MASS LLC: how to size automation, when an agent is the wrong tool, which process to touch first, and how to choose a product stack. Each subject has a starting article. Jump by topic, or read the full list—every piece is an ordinary link, not a filter that hides the rest.
+These are working notes from MASS: how to size automation, when an agent is the wrong tool, which process to touch first, and how to choose a product stack. Each subject has a starting article. Jump by topic, or read the full list—every piece is an ordinary link, not a filter that hides the rest.
 
 [AI automation](https://mass.llc/blog#ai-automation) [Operations](https://mass.llc/blog#operations) [Product and platforms](https://mass.llc/blog#product)
 

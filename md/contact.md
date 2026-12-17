@@ -1,16 +1,16 @@
 ---
-title: "Contact MASS About Your Project | MASS LLC"
-description: "Contact MASS LLC about a website, web application, or agentic AI project. Email info@mass.llc or call +1 540 488 7038."
+title: "Contact MASS About Your Project | MASS"
+description: "Contact MASS about a website, web application, or agentic AI project. Email info@mass.llc or call +1 540 488 7038."
 canonical: https://mass.llc/contact
 ---
 
 # Contact MASS about your project.
 
-MASS LLC is a web development and agentic AI studio registered in Patna, India. Email, call, or send a brief with the problem you want solved.
+MASS is a web development and agentic AI studio registered in Patna, India. Email, call, or send a brief with the problem you want solved.
 
 Company
 
-MASS LLC
+MASS
 
 Email
 
@@ -31,7 +31,7 @@ WhatsApp
 
 Registered address
 
-MASS, 3rd Floor, Shahina Complex, Ashiana-Digha Rd, Phulwari, Patna, Bihar 800014, India
+MASS, 3rd Floor, Shahina Complex, Ashiana - Digha Rd, Phulwari, Patna, Bihar 800014, India
 
 [Write a brief ↓](https://mass.llc/contact#brief)
 
@@ -41,7 +41,7 @@ How to reach MASS
 
 Company
 
-MASS LLC
+MASS
 
 Email
 
@@ -58,7 +58,7 @@ Phone — India
 
 Registered address
 
-MASS, 3rd Floor, Shahina Complex, Ashiana-Digha Rd, Phulwari, Patna, Bihar 800014, India
+MASS, 3rd Floor, Shahina Complex, Ashiana - Digha Rd, Phulwari, Patna, Bihar 800014, India
 
 ### What helps a useful first conversation
 

@@ -12,7 +12,7 @@ These terms govern use of the website [mass.llc](https://mass.llc/) and the serv
 
 ## Who we are
 
-MASS, 3rd Floor, Shahina Complex, Ashiana-Digha Rd, Phulwari, Patna, Bihar 800014, India
+MASS, 3rd Floor, Shahina Complex, Ashiana - Digha Rd, Phulwari, Patna, Bihar 800014, India
 
 Email: [info@mass.llc](mailto:info@mass.llc) or [work.ratananmol@gmail.com](mailto:work.ratananmol@gmail.com)
 Phone and WhatsApp: [+91 7483509091](tel:+917483509091)

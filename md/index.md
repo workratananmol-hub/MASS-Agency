@@ -10,13 +10,13 @@ software development
 
 # AI Automation, Web & Software Development for Businesses That Need Systems That Ship
 
-MASS LLC is an AI automation, web development, and software development company based in Patna, India. We build high-performance websites, web applications, AI agents, workflow automation, and custom software that help businesses improve operations, customer experience, and growth.
+MASS is an AI automation, web development, and software development company based in Patna, India. We build high-performance websites, web applications, AI agents, workflow automation, and custom software that help businesses improve operations, customer experience, and growth.
 
 [Explore Our work ↗](https://mass.llc/web-development#web-work)
 
 ## What is MASS?
 
-MASS (MASS LLC) is an AI automation, web development and software development company founded in 2022 and registered in Patna, Bihar, India. It builds AI agents, workflow automation, custom software and websites for startups and growing businesses in the United States, the United Kingdom, the UAE and India, and works with clients remotely. [Contact MASS](https://mass.llc/contact).
+MASS is an AI automation, web development and software development company founded in 2022 and registered in Patna, Bihar, India. It builds AI agents, workflow automation, custom software and websites for startups and growing businesses in the United States, the United Kingdom, the UAE and India, and works with clients remotely. [Contact MASS](https://mass.llc/contact).
 
 MASS product / in development
 
@@ -295,7 +295,7 @@ Clear answers about working with MASS, from custom websites and AI agents to pro
 
 ###
 
-MASS LLC designs and builds websites, web applications, AI agents, and workflow automations. We begin with the business problem, then choose the design and technology needed to solve it.
+MASS designs and builds websites, web applications, AI agents, and workflow automations. We begin with the business problem, then choose the design and technology needed to solve it.
 
 ###
 
@@ -303,7 +303,7 @@ MASS works with startups and established organizations, including technology, st
 
 ###
 
-MASS is registered at MASS, 3rd Floor, Shahina Complex, Ashiana-Digha Rd, Phulwari, Patna, Bihar 800014, India, and works with clients remotely in the United States, the United Kingdom, the UAE and India.
+MASS is registered at MASS, 3rd Floor, Shahina Complex, Ashiana - Digha Rd, Phulwari, Patna, Bihar 800014, India, and works with clients remotely in the United States, the United Kingdom, the UAE and India.
 
 ---
 
