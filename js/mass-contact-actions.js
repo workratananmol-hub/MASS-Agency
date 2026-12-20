@@ -6,9 +6,9 @@
     // WhatsApp number in international format, digits only (+91 74835 09091).
     whatsappNumber: '917483509091',
     whatsappMessage: 'Hi MASS, I found you on mass.llc and would like to discuss a project.',
-    // Booking link. Paste the Cal.com event URL here, for example
-    // 'https://cal.com/your-username/30min'. Empty means no booking button shows.
-    bookingUrl: ''
+    // Booking link (Google Calendar appointment page). Must be https.
+    // Empty means no booking button shows.
+    bookingUrl: 'https://calendar.app.google/UXy6QF11ww3gush69'
   };
 
   const track = (name, params) => {

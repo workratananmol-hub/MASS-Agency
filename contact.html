@@ -144,12 +144,20 @@
                             <option>Other</option>
                         </select><span class="error" role="status"></span></div>
                     <div class="field"><label for="budget">Budget range (optional)</label><select id="budget"
-                            name="budget" toolparamdescription="Optional budget range in US dollars.">
+                            name="budget" toolparamdescription="Optional budget range, in Indian rupees (INR) or US dollars (USD). The value starts with its currency, for example INR ₹30,000–₹50,000 or USD Under $15,000.">
                             <option value="">Select a range</option>
-                            <option>Under $15,000</option>
-                            <option>$15,000–$50,000</option>
-                            <option>$50,000–$100,000</option>
-                            <option>$100,000+</option>
+                            <optgroup label="INR">
+                                <option value="INR ₹30,000–₹50,000">₹30,000–₹50,000</option>
+                                <option value="INR ₹50,000–₹1,00,000">₹50,000–₹1,00,000</option>
+                                <option value="INR ₹1,00,000–₹2,50,000">₹1,00,000–₹2,50,000</option>
+                                <option value="INR ₹2,50,000+">₹2,50,000+</option>
+                            </optgroup>
+                            <optgroup label="USD">
+                                <option value="USD Under $15,000">Under $15,000</option>
+                                <option value="USD $15,000–$50,000">$15,000–$50,000</option>
+                                <option value="USD $50,000–$100,000">$50,000–$100,000</option>
+                                <option value="USD $100,000+">$100,000+</option>
+                            </optgroup>
                         </select><span class="error" role="status"></span></div><button class="btn ghost"
                         type="submit">Send this brief
                         <span>↗</span></button>
