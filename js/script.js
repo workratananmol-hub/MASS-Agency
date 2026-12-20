@@ -320,14 +320,15 @@ form?.addEventListener("submit",async event=>{
   const payload={name,email,company,budget,found_us:foundUs,message:details,website:form.website?form.website.value:"",page:location.pathname,referrer:document.referrer?(()=>{try{const r=new URL(document.referrer);return r.origin+r.pathname}catch{return""}})():"",utm_source:params.get("utm_source")||"",utm_medium:params.get("utm_medium")||"",utm_campaign:params.get("utm_campaign")||""};
   if(submit)submit.disabled=true;
   if(status)status.textContent="Sending your brief…";
-  let sent=false;
+  let sent=false,reason="";
+  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),15000);
   try{
-    const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),15000);
     const response=await fetch("/api/lead.php",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload),signal:controller.signal});
-    clearTimeout(timer);
     const result=await response.json().catch(()=>({}));
-    sent=response.ok&&result.ok===true;
-  }catch{sent=false}
+    sent=response.ok&&result!==null&&result.ok===true;
+    if(!sent)reason=response.ok?"invalid_response":"http_"+response.status;
+  }catch(error){sent=false;reason=(controller.signal.aborted||(error&&error.name==="AbortError"))?"timeout":"network"}
+  clearTimeout(timer);
   if(submit)submit.disabled=false;
   if(sent){
     if(status)status.textContent="";
@@ -337,6 +338,7 @@ form?.addEventListener("submit",async event=>{
     form.reset();
     return;
   }
+  trackMassEvent("form_error",{form:"contact_form",reason:reason||"network"});
   if(status)status.textContent="";
   if(success){success.classList.add("show");success.focus();const text=success.querySelector("p");if(text)text.textContent="Your email app will open with this brief ready for review. Send the email to share it with MASS."}
   if(fallback){const output=fallback.querySelector("textarea"),emailLink=fallback.querySelector("a"),copyButton=fallback.querySelector("button");if(output)output.value=body;if(emailLink)emailLink.href=mailto;if(copyButton)copyButton.onclick=async()=>{try{await navigator.clipboard.writeText(body);copyButton.textContent="Copied"}catch{if(output){output.focus();output.select()}}};fallback.hidden=false}

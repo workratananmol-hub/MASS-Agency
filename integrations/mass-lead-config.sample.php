@@ -9,4 +9,11 @@ return [
     // Where lead emails go, and the sender address (must be a mass.llc mailbox on Hostinger).
     'notify_email' => 'info@mass.llc',
     'from_email' => 'info@mass.llc',
+    // Optional authenticated SMTP (recommended). Used only when smtp_user AND
+    // smtp_pass are both filled in. Hostinger: smtp.hostinger.com, port 465 (SSL).
+    // smtp_user is normally the same mailbox as from_email.
+    'smtp_host' => 'smtp.hostinger.com',
+    'smtp_port' => 465,
+    'smtp_user' => '',
+    'smtp_pass' => '',
 ];
