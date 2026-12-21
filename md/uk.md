@@ -146,7 +146,7 @@ India is four and a half to five and a half hours ahead of the UK, depending on 
 
 ###
 
-Usually the work that repeats daily and follows clear rules: enquiry replies, intake, booking, document handling and reporting. The [five processes to automate first](https://mass.llc/business-processes-automate-first) explains how to choose.
+Usually the work that repeats daily and follows clear rules: enquiry replies, intake, booking, document handling and reporting. The [five processes to automate first](https://mass.llc/business-processes-automate-first) explains how to choose, and [our AI receptionist guide](https://mass.llc/ai-receptionist-uk) covers phone calls.
 
 ###
 

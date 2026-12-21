@@ -42,7 +42,7 @@ Who it suits
 
 ## Teams that outgrew one-off automations.
 
-MASS has built and delivered WhatsApp agents, AI voice agents and n8n workflow systems for client businesses. n8n is a good fit when workflows branch, touch several systems or must stay on your own server.
+MASS has built and delivered WhatsApp agents, AI voice agents and n8n workflow systems for client businesses. n8n is a good fit when workflows branch, touch several systems or must stay on your own server. Comparing tools? Read [n8n vs Zapier vs Make for a small business](https://mass.llc/n8n-vs-zapier-vs-make).
 
 ### Growing Zapier or Make bills
 

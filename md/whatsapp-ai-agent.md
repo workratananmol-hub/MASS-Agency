@@ -42,7 +42,7 @@ Who it suits
 
 ## Businesses where customers already message on WhatsApp.
 
-MASS has built and delivered WhatsApp agents, AI voice agents and n8n workflow systems for client businesses. It suits businesses that get the same questions every day.
+MASS has built and delivered WhatsApp agents, AI voice agents and n8n workflow systems for client businesses. It suits businesses that get the same questions every day. Read [how the official WhatsApp setup works for a Bengaluru business](https://mass.llc/whatsapp-chatbot-bengaluru), or [for a UAE business in Arabic and English](https://mass.llc/whatsapp-chatbot-uae).
 
 ### Clinics and healthcare providers
 

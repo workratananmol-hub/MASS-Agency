@@ -98,7 +98,7 @@ How MASS builds it
 
 ## What goes into a voice agent.
 
-A voice agent combines a phone number, speech recognition, a language model, a synthetic voice and tool calls to your systems. MASS tests response speed, interruptions and accents on real call scripts before launch.
+A voice agent combines a phone number, speech recognition, a language model, a synthetic voice and tool calls to your systems. MASS tests response speed, interruptions and accents on real call scripts before launch. For UK businesses, see [what an AI receptionist should answer and hand back](https://mass.llc/ai-receptionist-uk). For US real estate, see [what a voice agent should handle for an agent or brokerage](https://mass.llc/ai-voice-agent-real-estate).
 
 ### Phone number
 
