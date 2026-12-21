@@ -98,7 +98,7 @@ High-impact customer, financial, or contractual actions can remain behind an exp
 
 ### Language requirements
 
-If English and Arabic experiences are required, content ownership, translation, layout testing, and search strategy should be scoped as real product work.
+If English and Arabic experiences are required, content ownership, translation, layout testing, and search strategy should be scoped as real product work. For WhatsApp, see [how a UAE business sets up a WhatsApp chatbot in Arabic and English](https://mass.llc/whatsapp-chatbot-uae).
 
 ### Hosting and vendors
 

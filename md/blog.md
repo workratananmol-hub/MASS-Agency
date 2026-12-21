@@ -11,7 +11,7 @@ for the work ahead.
 
 These are working notes from MASS: how to size automation, when an agent is the wrong tool, which process to touch first, and how to choose a product stack. Each subject has a starting article. Jump by topic, or read the full list—every piece is an ordinary link, not a filter that hides the rest.
 
-[AI automation](https://mass.llc/blog#ai-automation) [Operations](https://mass.llc/blog#operations) [Product and platforms](https://mass.llc/blog#product)
+[AI automation](https://mass.llc/blog#ai-automation) [Operations](https://mass.llc/blog#operations) [WhatsApp, voice and n8n](https://mass.llc/blog#agents) [Product and platforms](https://mass.llc/blog#product)
 
 ![Abstract model balancing automation costs, time savings, risk, and return](assets/blog/ai-automation-roi.webp)
 
@@ -46,6 +46,22 @@ Start with which processes to automate first. Then the US staffing screening gui
 15 February 2026 — Volume, repeatability, data quality, exceptions, and when to wait 15 February 2026](https://mass.llc/business-processes-automate-first) [![Candidate screening automation visual](assets/blog/candidate-screening.webp)05## Automating Candidate Screening: What Actually Works in US Staffing
 
 15 December 2025 — Extraction, recruiter review, privacy, and bias risk. Not a hiring decision 15 December 2025](https://mass.llc/automating-candidate-screening-us-staffing)
+
+## WhatsApp, voice and n8n
+
+Practical guides to AI receptionists, voice agents, WhatsApp chatbots and choosing a workflow tool. Related services: [WhatsApp AI agents](https://mass.llc/whatsapp-ai-agent) · [AI voice agents](https://mass.llc/ai-voice-agent) · [n8n automation](https://mass.llc/n8n-automation).
+
+[![AI support agent visual](assets/blog/ai-support-agent.webp)08## AI Receptionist for UK Small Businesses: What It Should Answer, and What It Should Hand Back
+
+17 December 2026 — Fit, setup, UK recording and calling rules, and where it goes wrong 17 December 2026](https://mass.llc/ai-receptionist-uk) [![AI agent workflow visual](assets/blog/ai-agent-business.webp)09## WhatsApp Chatbot for Your Bengaluru Business: How the Official Setup Works
+
+17 December 2026 — App versus API, Meta rules, what you pay for and launch steps 17 December 2026](https://mass.llc/whatsapp-chatbot-bengaluru) [![Process automation network](assets/blog/process-automation.webp)10## n8n vs Zapier vs Make for a Small Business: How to Choose
+
+17 December 2026 — Billing, ownership, self-hosting and moving workflows safely 17 December 2026](https://mass.llc/n8n-vs-zapier-vs-make) [![AI agent workflow visual](assets/blog/ai-agent-business.webp)11## WhatsApp Chatbot for a UAE Business: Arabic, English and the Official Setup
+
+21 December 2026 — Arabic and English, Meta rules, customer data and launch steps 21 December 2026](https://mass.llc/whatsapp-chatbot-uae) [![AI support agent visual](assets/blog/ai-support-agent.webp)12## AI Voice Agent for Real Estate: What It Should Handle, and What It Should Hand Back
+
+21 December 2026 — Listing calls, showings, handback rules, TCPA, recording and fair housing 21 December 2026](https://mass.llc/ai-voice-agent-real-estate)
 
 ## Product and platforms
 

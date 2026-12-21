@@ -1,0 +1,18 @@
+/* Floating contact actions (WhatsApp + Book a call).
+   Loaded by js/mass-contact-actions.js on every page that uses the widget,
+   so pages with their own stylesheets (campus, mims) get the same styling. */
+.mass-quick-actions{position:fixed;right:16px;bottom:16px;z-index:10030;display:flex;flex-direction:column;align-items:flex-end;gap:10px;margin:0;padding:0}
+.mass-quick-actions a{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;margin:0;padding:10px 16px;border:0;border-radius:999px;font:600 14px/1.2 "Instrument Sans",Arial,sans-serif;letter-spacing:0;text-transform:none;text-decoration:none;white-space:nowrap;box-shadow:0 4px 18px #0002}
+.mass-quick-actions .mass-whatsapp{background:#1f7a4d;color:#fff}
+.mass-quick-actions .mass-booking{background:#173b35;color:#fff}
+.mass-quick-actions a:hover{filter:brightness(1.08)}
+.mass-quick-actions a:focus-visible{outline:3px solid #f2aa43;outline-offset:3px}
+.mass-quick-actions svg{display:block;width:18px;height:18px;max-width:18px;flex:none}
+@media(max-width:600px){
+  .mass-quick-actions{right:12px;bottom:12px;gap:8px}
+  .mass-quick-actions a{padding:10px 14px}
+  .mass-quick-actions .mass-whatsapp{width:48px;height:48px;padding:0}
+  .mass-quick-actions .mass-whatsapp svg{width:22px;height:22px;max-width:22px}
+  .mass-quick-actions .mass-whatsapp .mass-label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+}
+@media print{.mass-quick-actions{display:none}}
