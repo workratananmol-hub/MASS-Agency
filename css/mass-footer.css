@@ -354,3 +354,16 @@
     margin-top: -28px;
   }
 }
+
+/* Mobile footer: tighter copyright lines and room at the end of the page so the
+   fixed WhatsApp, Book a call and Privacy settings buttons don't cover it. */
+@media(max-width:600px) {
+  .mass-footer.footer, .mass-footer .footer {
+    padding-bottom: 76px;
+  }
+
+  .mass-footer .footer__bottom {
+    gap: 6px;
+    padding: 18px 0 20px;
+  }
+}

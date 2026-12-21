@@ -55,7 +55,7 @@
     .mass-consent{position:fixed;inset:auto 20px 20px auto;width:min(440px,calc(100vw - 40px));padding:22px;background:#f7f6ef;color:#172b2b;border:1px solid #c6cdc5;border-radius:4px;box-shadow:0 8px 40px #0002;z-index:10050;font:15px/1.5 "Instrument Sans",Arial,sans-serif}
     .mass-consent[hidden]{display:none}.mass-consent h2{font:600 19px/1.3 "Instrument Sans",Arial,sans-serif;letter-spacing:0;margin:0 0 8px}.mass-consent p{font:15px/1.5 "Instrument Sans",Arial,sans-serif;margin:0 0 16px;color:#344846}.mass-consent a{color:inherit;text-decoration:underline}
     .mass-consent-actions{display:flex;gap:10px}.mass-consent button,.mass-consent-open{font:600 14px/1.3 "Instrument Sans",Arial,sans-serif;border:1px solid #173b35;border-radius:3px;cursor:pointer}.mass-consent button{flex:1;padding:11px 10px;background:#173b35;color:#fff}.mass-consent button:last-child{background:#f7f6ef;color:#173b35}.mass-consent button:focus-visible,.mass-consent-open:focus-visible{outline:3px solid #f2aa43;outline-offset:4px}
-    .mass-consent-open{position:fixed;bottom:12px;left:12px;min-height:44px;padding:10px 12px;color:#173b35;background:#f7f6ef;z-index:10040;box-shadow:0 2px 10px #0001;font-size:12px}
+    .mass-consent-open{position:fixed;bottom:12px;left:12px;min-height:44px;padding:10px 16px;color:#fff;background:#173b35;border-color:#173b35;border-radius:999px;z-index:10040;box-shadow:0 4px 18px #0002;font-size:12px}
     @media(max-width:600px){.mass-consent{inset:auto 12px 52px;width:calc(100vw - 24px);padding:18px}}
     @media print{.mass-consent,.mass-consent-open{display:none}}
   `;
