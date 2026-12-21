@@ -77,7 +77,7 @@ Lead routing, document and email processing, AI agents
 
 ## When self-hosted n8n makes sense
 
-We run n8n on a VPS for our own work and set it up for clients on servers they own. It is worth it when:
+We run n8n on a VPS for our own work and for client workflows, either on a server we manage or on one the client owns. It is worth it when:
 
 -   Customer or business data should not pass through another third-party platform, or must stay in a chosen region such as the UK, EU, UAE or India.
 -   Your automation bill climbs with volume.
@@ -106,7 +106,7 @@ It asks for more technical comfort than Zapier. Many small businesses have n8n b
 
 Can I self-host n8n on Hostinger or another VPS?
 
-Yes. n8n runs on a VPS such as Hostinger with HTTPS, backups and access control. MASS sets this up in the client's own account.
+Yes. n8n runs on a VPS such as Hostinger with HTTPS, backups and access control. MASS can host it for the client or set it up in the client's own account.
 
 Can I move my Zaps or Make scenarios to n8n?
 
