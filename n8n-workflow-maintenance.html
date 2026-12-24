@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>n8n Workflow Maintenance: Silent Failures, Checks and Who Fixes Them | MASS</title>
+    <script src="/js/analytics-consent.js?v=20261221-qa1" defer></script>
+    <script src="/js/mass-contact-actions.js?v=20261221-qa1" defer></script>
+    <meta name="description" content="An n8n workflow can stop doing its job without showing an error. The checks that catch it, what monthly n8n maintenance should include, and how to choose who looks after your workflows.">
+    <meta name="robots" content="index,follow">
+    <meta name="author" content="MASS">
+    <link rel="canonical" href="https://mass.llc/n8n-workflow-maintenance">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="n8n workflow maintenance: how to catch silent failures, and who fixes them">
+    <meta property="og:description" content="An n8n workflow can stop doing its job without showing an error. The checks that catch it, what monthly n8n maintenance should include, and how to choose who looks after your workflows.">
+    <meta property="og:url" content="https://mass.llc/n8n-workflow-maintenance">
+    <meta property="og:image" content="https://mass.llc/assets/blog/process-automation.webp">
+    <meta property="og:site_name" content="MASS">
+    <meta property="article:published_time" content="2026-12-24">
+    <meta property="article:modified_time" content="2026-12-24">
+    <meta property="article:section" content="Workflow automation">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="n8n workflow maintenance: how to catch silent failures, and who fixes them">
+    <meta name="twitter:description" content="An n8n workflow can stop doing its job without showing an error. The checks that catch it, what monthly n8n maintenance should include, and how to choose who looks after your workflows.">
+    <meta name="twitter:image" content="https://mass.llc/assets/blog/process-automation.webp">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css?v=20261221-qa1">
+    <link rel="stylesheet" href="/css/mass-navigation.css?v=20261024-release8">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "n8n workflow maintenance: how to catch silent failures, and who fixes them", "description": "An n8n workflow can stop doing its job without showing an error. The checks that catch it, what monthly n8n maintenance should include, and how to choose who looks after your workflows.", "image": "https://mass.llc/assets/blog/process-automation.webp", "datePublished": "2026-12-24", "dateModified": "2026-12-24", "author": {"@type": "Organization", "name": "MASS", "url": "https://mass.llc/"}, "publisher": {"@type": "Organization", "@id": "https://mass.llc/", "name": "MASS", "url": "https://mass.llc/", "logo": {"@type": "ImageObject", "url": "https://mass.llc/favicon.svg"}}, "mainEntityOfPage": "https://mass.llc/n8n-workflow-maintenance", "@id": "https://mass.llc/n8n-workflow-maintenance", "url": "https://mass.llc/n8n-workflow-maintenance", "inLanguage": "en"}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mass.llc/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://mass.llc/blog"}, {"@type": "ListItem", "position": 3, "name": "Article", "item": "https://mass.llc/n8n-workflow-maintenance"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I know if an n8n workflow has stopped working?", "acceptedAnswer": {"@type": "Answer", "text": "Do not rely on the error alert alone. Have the workflow report to a tool outside n8n when it finishes, and check that it actually wrote something. If the report is late or the count is zero for too long, look at it."}}, {"@type": "Question", "name": "Does the n8n Error Trigger catch everything?", "acceptedAnswer": {"@type": "Answer", "text": "No. It runs when an execution fails. It does not run when a schedule never fires, when n8n is offline, or when a step succeeds with empty or wrong data."}}, {"@type": "Question", "name": "How often should I update self-hosted n8n?", "acceptedAnswer": {"@type": "Answer", "text": "Checking once a month is a sensible rhythm for a small business, and sooner for a security fix. Back up first, read the release notes and try the update on a copy."}}, {"@type": "Question", "name": "Can MASS take over n8n workflows built by someone else?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, after a review. MASS first lists what each workflow does, which logins it uses and what is broken, then agrees what to fix and what to support."}}, {"@type": "Question", "name": "Is it easier to rebuild a broken workflow than to fix it?", "acceptedAnswer": {"@type": "Answer", "text": "Sometimes. If nobody can say what the workflow should do, writing that down and rebuilding is often quicker. If one app changed, a fix is usually enough."}}, {"@type": "Question", "name": "How much does n8n maintenance cost?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on how many workflows matter, what they connect to and how quickly you need a response. MASS agrees this after looking at your setup and does not publish a fixed fee."}}]}</script>
+<script src="/js/mass-navigation.js?v=20261218-patna1" defer></script>
+    <script src="js/script.js?v=20261214-found1" defer></script>
+  <link rel="stylesheet" href="/css/mass-cursor.css?v=20261024-release8">
+  <script src="/js/mass-cursor.js?v=20261024-release8" defer></script>
+</head>
+
+<body class="article-page"><a class="skip" href="#main">Skip to content</a>
+    <header class="site-header dark"><a class="logo" href="/">MASS</a><button class="menu"
+            aria-label="Open navigation" aria-expanded="false">☰</button>
+        <nav class="nav" aria-label="Primary"><a href="/">Home</a><a href="/web-development">Website</a><a
+                href="/agentic-ai">Agentic AI</a><a href="/mims">MIMS</a><a href="/campus">Campus</a></nav><a class="nav-cta" href="/contact">Start a project
+            <span>↗</span></a>
+    </header>
+    <main id="main">
+        <article>
+            <header class="article-hero">
+                <div class="article-meta"><span>Workflow automation · 7 min read</span><time datetime="2026-12-24">24 December 2026</time></div>
+                <h1>n8n workflow maintenance: <span class="serif">how to catch silent failures, and who fixes them</span></h1>
+                <p class="article-deck">The workflow that turns red is the easy one. The expensive one stays green, or stops running, and a customer tells you three weeks later.</p>
+            </header>
+            <div class="article-layout">
+                <aside class="article-toc"><strong>In this guide</strong><a href="#silent">Why failures stay silent</a><a href="#checks">Four checks</a><a href="#monthly">Monthly checklist</a><a href="#who">Who should do it</a><a href="#takeover">Taking over old workflows</a><a href="#ask">What to ask</a><a href="#faq">FAQ</a></aside>
+                <div class="article-body">
+                    <p class="quick-answer">n8n workflow maintenance means checking that workflows still produce the right result, not only that they ran. An error workflow in n8n tells you when a run fails. It does not tell you when a schedule never started, the server was down, or a step finished "successfully" with no data. Cover those with a check from outside n8n and a check on the result. Add updates, tested backups and a named person who gets the alerts. MASS builds <a href="/n8n-automation">n8n workflows</a> and can look after them under a separate support agreement.</p>
+                    <h2 id="silent">Why n8n failures stay silent</h2>
+                    <p>n8n has a good built-in tool for errors. You <a href="https://docs.n8n.io/build/flow-logic/handle-errors-gracefully" target="_blank" rel="noopener">set an error workflow</a>, and it runs when an execution fails, so you can get an email or a Slack message. Every production workflow should have one. But it needs a failed run to react to, and these problems do not give it one:</p>
+                    <ul>
+                        <li><strong>The run never started.</strong> A schedule was switched off, or a form now posts to a different address. There is no execution, so there is no error.</li>
+                        <li><strong>n8n itself was down.</strong> If the server runs out of memory or disk, the error workflow is down with it.</li>
+                        <li><strong>The step worked but returned nothing.</strong> An app answers "OK" with an empty list, and the run ends green with no leads in it.</li>
+                        <li><strong>A step was set to continue on error.</strong> Useful in the right place, but it hides the failure from everyone.</li>
+                        <li><strong>Part of a batch was skipped.</strong> 188 of 200 records were written, and the run still looks fine.</li>
+                        <li><strong>The answer is wrong.</strong> An AI step put the enquiry in the wrong category. Nothing broke, technically.</li>
+                    </ul>
+                    <h2 id="checks">Four checks that catch them</h2>
+                    <ol>
+                        <li><strong>An error workflow on every live workflow.</strong> Send it to a shared inbox or channel, not to the person who built it. Group repeat alerts, or one outage will send forty emails and people will mute them.</li>
+                        <li><strong>A heartbeat from outside n8n.</strong> The workflow pings an uptime tool when it finishes. If the ping is late, the tool alerts you. It must not run on the same server it is watching.</li>
+                        <li><strong>A check on the result.</strong> Before a workflow ends, count what it wrote. Zero can be normal on a quiet day, so set the limit per workflow, such as "no new leads in 48 hours".</li>
+                        <li><strong>A weekly look by a person.</strong> Take five records at random and follow each one from start to finish. This is the only check that finds wrong answers.</li>
+                    </ol>
+                    <h2 id="monthly">A monthly n8n maintenance checklist</h2>
+                    <table class="article-table">
+                        <thead><tr><th>Task</th><th>Why</th></tr></thead>
+                        <tbody>
+                            <tr><td>Read the release notes, back up, then update n8n on a test copy first</td><td>Updates fix security issues, and some change how a node behaves</td></tr>
+                            <tr><td>Restore a backup somewhere else and open it</td><td>A backup nobody has restored is a guess</td></tr>
+                            <tr><td>Check that the encryption key is stored safely, apart from the server</td><td>n8n uses it to encrypt saved logins. Without it, a restored backup cannot read them</td></tr>
+                            <tr><td>Check logins and API keys that expire soon</td><td>Expired access is a common reason a workflow stops</td></tr>
+                            <tr><td>Check disk space and old execution data</td><td>The n8n database grows and can fill the server</td></tr>
+                            <tr><td>Remove access for people who have left</td><td>Workflows hold keys to your CRM, inbox and store</td></tr>
+                            <tr><td>Update the one-page note for any workflow that changed</td><td>The next person needs to know what it does and who relies on it</td></tr>
+                        </tbody>
+                    </table>
+                    <p>On n8n Cloud, n8n runs the server for you. The workflow checks, logins and notes are still yours.</p>
+                    <h2 id="who">Who should do it</h2>
+                    <ul>
+                        <li><strong>Someone on your team</strong>, if you have a few simple workflows and a person who is comfortable opening n8n. Give them time for it, or it will not happen.</li>
+                        <li><strong>The person who built it</strong>, if they are still available and it is written down what they cover and how fast they respond.</li>
+                        <li><strong>A freelancer or agency on a support agreement</strong>, if the workflows touch customers, money or orders and nobody inside can fix them.</li>
+                    </ul>
+                    <p>If a workflow could stop for a week and nobody would mind, it does not need a support agreement. It may not need to exist.</p>
+                    <h2 id="takeover">Taking over workflows someone else built</h2>
+                    <p>This is a common starting point: the builder has left, and something has stopped. The order we would work in:</p>
+                    <ol>
+                        <li>Export every workflow and take a backup before touching anything.</li>
+                        <li>List each workflow with its trigger, the apps it touches, who relies on it and when it last did something useful.</li>
+                        <li>Find logins that belong to the old builder's personal accounts and move them to yours.</li>
+                        <li>Add the four checks to the workflows that matter, then fix what they show.</li>
+                        <li>Switch off the ones nobody can explain, one at a time, and wait before deleting.</li>
+                    </ol>
+                    <h2 id="ask">What to ask before you give anyone access</h2>
+                    <ul>
+                        <li>Whose name are the server, the n8n account and the app logins in?</li>
+                        <li>Who gets the alert, and what happens outside working hours?</li>
+                        <li>When did you last restore a backup?</li>
+                        <li>What is included each month, and what is charged as new work?</li>
+                        <li>If we stop working together, what do we receive?</li>
+                    </ul>
+                    <p>With MASS, the server, n8n instance, workflows and credentials stay in your name when we build on your server, and each workflow comes with a short note on what it does. If you want us to host it, we say so in writing and agree how it is handed over.</p>
+                    <h2 id="faq">Frequently asked questions</h2>
+                    <div class="article-faq">
+<details><summary>How do I know if an n8n workflow has stopped working?</summary><p>Do not rely on the error alert alone. Have the workflow report to a tool outside n8n when it finishes, and check that it actually wrote something. If the report is late or the count is zero for too long, look at it.</p></details>
+<details><summary>Does the n8n Error Trigger catch everything?</summary><p>No. It runs when an execution fails. It does not run when a schedule never fires, when n8n is offline, or when a step succeeds with empty or wrong data.</p></details>
+<details><summary>How often should I update self-hosted n8n?</summary><p>Checking once a month is a sensible rhythm for a small business, and sooner for a security fix. Back up first, read the release notes and try the update on a copy.</p></details>
+<details><summary>Can MASS take over n8n workflows built by someone else?</summary><p>Yes, after a review. MASS first lists what each workflow does, which logins it uses and what is broken, then agrees what to fix and what to support.</p></details>
+<details><summary>Is it easier to rebuild a broken workflow than to fix it?</summary><p>Sometimes. If nobody can say what the workflow should do, writing that down and rebuilding is often quicker. If one app changed, a fix is usually enough.</p></details>
+<details><summary>How much does n8n maintenance cost?</summary><p>It depends on how many workflows matter, what they connect to and how quickly you need a response. MASS agrees this after looking at your setup and does not publish a fixed fee.</p></details>
+                    </div>
+                    <p class="article-services">Work with MASS: <a href="/n8n-automation">n8n automation</a>, <a href="/whatsapp-ai-agent">WhatsApp AI agents</a> and <a href="/ai-voice-agent">AI voice agents</a> for businesses in the <a href="/usa">US</a>, the <a href="/uk">UK</a>, the <a href="/uae">UAE</a> and <a href="/india">India</a>. <a href="/contact">Send MASS a brief</a>.</p>
+                    <div class="article-sources"><strong>Sources:</strong> n8n documentation on <a href="https://docs.n8n.io/build/flow-logic/handle-errors-gracefully" target="_blank" rel="noopener">error workflows</a>, <a href="https://docs.n8n.io/deploy/host-n8n/configure-n8n/basic-configuration/configuration-examples/set-a-custom-encryption-key" target="_blank" rel="noopener">the encryption key</a> and <a href="https://docs.n8n.io/deploy/host-n8n/keep-n8n-running/update-n8n" target="_blank" rel="noopener">updating</a>, checked 24 December 2026. <strong>Related MASS guides:</strong> <a href="/n8n-vs-zapier-vs-make">n8n vs Zapier vs Make</a>; <a href="/business-processes-automate-first">What to automate first</a>.</div>
+                </div>
+            </div>
+        </article>
+        <section class="article-cta">
+            <h2>Know when a workflow stops, <span class="serif">before a customer tells you.</span></h2><a class="btn" href="/contact">Talk about n8n support <span>↗</span></a>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="footer__inner">
+            <div class="footer__top">
+                <a href="/" class="footer__logo">MASS</a>
+                <a href="mailto:info@mass.llc" class="btn footer__email-btn">info@mass.llc</a>
+            </div>
+            <div class="footer__grid">
+                <div>
+                    <p class="footer__col-header">Pages</p>
+                    <ul class="footer__col-list">
+                        <li><a href="/">Home <span>→</span></a></li>
+                        <li><a href="/about">About <span>→</span></a></li>
+                        <li><a href="/contact">Contact <span>→</span></a></li>
+                        <li><a href="/blog">Blogs <span>→</span></a></li>
+                        <li><a href="/terms">Terms of Service <span>→</span></a></li>
+                        <li><a href="/privacy-policy">Privacy Policy <span>→</span></a></li>
+
+                        <li><a href="/mims">MIMS <span>→</span></a></li>
+                        <li><a href="/campus">Campus AI sessions <span>→</span></a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="footer__col-header">Services</p>
+                    <ul class="footer__col-list">
+                        <li><a href="/web-development">Website <span>→</span></a></li>
+                        <li><a href="/agentic-ai">Agentic AI <span>→</span></a></li>
+                        <li><a href="/ai-automation">AI Automation <span>→</span></a></li>
+                        <li><a href="/whatsapp-ai-agent">WhatsApp AI Agents <span>→</span></a></li>
+                        <li><a href="/ai-voice-agent">AI Voice Agents <span>→</span></a></li>
+                        <li><a href="/n8n-automation">n8n Automation <span>→</span></a></li>
+                        <li><a href="/software-development">Custom Software <span>→</span></a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="footer__col-header">Social</p>
+                    <ul class="footer__col-list footer__social-list" aria-label="Social profiles">
+<li><a class="footer-social-button" href="https://www.instagram.com/ma_software_solutions/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a></li>
+<li><a class="footer-social-button" href="https://www.linkedin.com/company/mass-growth-partner/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9v9M6 6.5v.01M10 18v-5.2c0-2 1.2-3.2 2.9-3.2s3.1 1.2 3.1 3.5V18M10 12v6"/></svg></a></li>
+<li><a class="footer-social-button" href="https://www.reddit.com/user/Ratan_Anmol1094/" target="_blank" rel="noopener noreferrer" aria-label="Reddit"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="7"/><circle cx="9" cy="12" r="1"/><circle cx="15" cy="12" r="1"/><path d="M9 15c1.8 1.3 4.2 1.3 6 0M12 6l1-3 3 1M5 10c-2-1-3 2-1 3M19 10c2-1 3 2 1 3"/></svg></a></li>
+<li><a class="footer-social-button" href="https://x.com/anmol_rata92354" target="_blank" rel="noopener noreferrer" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4l14 16M19 4L5 20"/></svg></a></li>
+<li><a class="footer-social-button" href="https://www.threads.com/@ma_software_solutions" target="_blank" rel="noopener noreferrer" aria-label="Threads"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 10.5c-.4-4-7-5-9.3-1.6-2.4 3.5-.4 9.1 4.3 9.1 4.2 0 6.3-2.7 5.2-5.1-.9-2-4.5-2.3-5.8-.5-1.2 1.7.3 3.8 2.3 3.3 2.6-.7 3.5-4.6 2.2-7.5C13.7 4.4 7.9 4.5 5.7 8c-2.4 3.8-.7 10 4.1 11.6 4 1.3 8.2-.8 9.3-4.7"/></svg></a></li>
+<li><button class="footer-social-button" type="button" aria-label="Facebook link coming soon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 21v-8h3l.5-3H14V8.4c0-.9.3-1.5 1.6-1.5H18V4.2c-.4-.1-1.3-.2-2.4-.2-2.4 0-4.1 1.5-4.1 4.2V10H9v3h2.5v8"/></svg></button></li>
+<li><button class="footer-social-button" type="button" aria-label="GitHub link coming soon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 19c-4 1-4-2-6-2m12 4v-3a3 3 0 0 0-.8-2.4c2.7-.3 5.5-1.3 5.5-6a4.7 4.7 0 0 0-1.3-3.2 4.4 4.4 0 0 0-.1-3.2s-1-.3-3.3 1.3a11.4 11.4 0 0 0-6 0C5.8 3 4.8 3.3 4.8 3.3a4.4 4.4 0 0 0-.1 3.2 4.7 4.7 0 0 0-1.3 3.2c0 4.7 2.8 5.7 5.5 6A3 3 0 0 0 8 18v3"/></svg></button></li>
+<li><button class="footer-social-button" type="button" aria-label="YouTube link coming soon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12c0 4-1 6-3 6H6c-2 0-3-2-3-6s1-6 3-6h12c2 0 3 2 3 6z"/><path d="m10 9 5 3-5 3z"/></svg></button></li>
+</ul>
+                </div>
+                <div>
+                    <p class="footer__col-header">Contact</p>
+                    <div class="footer__col-list footer__contact">
+                        <p class="footer__address">MASS, 3rd Floor, Shahina Complex, Ashiana - Digha Rd, Phulwari, Patna, Bihar 800014, India</p>
+                        <p><a href="mailto:info@mass.llc">info@mass.llc</a></p><p><a href="mailto:work.ratananmol@gmail.com">work.ratananmol@gmail.com</a></p>
+                        <p><a href="tel:+917483509091" aria-label="Call MASS in India at +91 7483509091">+91 7483509091</a></p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>© 2022–2026 MASS · All rights reserved.</p>
+                <p>Designed &amp; built by MASS</p>
+            </div>
+            <div class="footer__watermark" aria-hidden="true">MASS</div>
+            <div id="footer-wave" class="footer__wave-canvas" aria-hidden="true"></div>
+        </div>
+    </footer>
+<script src="/js/webmcp.js?v=20261112-agent1" defer></script></body>
+
+</html>

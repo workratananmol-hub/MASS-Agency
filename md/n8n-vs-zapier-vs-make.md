@@ -116,6 +116,22 @@ Which is best for AI workflows?
 
 All three offer AI steps. n8n gives the most control over AI agents, approvals and logging, which matters when an AI step reads customer messages or documents.
 
+I cannot code. Which one should I start with?
+
+Zapier for a simple link between two or three apps, or Make if you like to see the steps drawn out. Start with one small job, such as a form that fills a sheet, before you compare anything else.
+
+Which one is easiest to keep running?
+
+The one somebody on your side will actually open. Zapier and Make look after the servers. Self-hosted n8n also needs updates, backups and monitoring. Our [n8n maintenance checklist](https://mass.llc/n8n-workflow-maintenance) shows what that involves.
+
+Can I self-host n8n for free?
+
+The Community Edition has no licence fee for your own internal use. You still pay for the server, and someone has to maintain it.
+
+Is n8n outdated in 2026?
+
+No. It is still actively developed, and MASS still builds on it. The better question is whether your workflows are complex or frequent enough to need it.
+
 Work with MASS: [n8n automation and self-hosted setup](https://mass.llc/n8n-automation) and [AI automation services](https://mass.llc/ai-automation) for businesses in the [United States](https://mass.llc/usa), the [UK](https://mass.llc/uk), the [UAE](https://mass.llc/uae) and [India](https://mass.llc/india). [Send MASS a brief](https://mass.llc/contact).
 
 **Related MASS guides:** [What to automate first](https://mass.llc/business-processes-automate-first); [How to calculate automation ROI](https://mass.llc/ai-automation-roi).

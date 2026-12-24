@@ -156,6 +156,10 @@ An automation follows a defined operating path and may use AI inside specific st
 
 Send MASS one workflow: what triggers it, what people do today, which systems are involved, where errors happen, and what a successful result looks like. We will determine whether it should be rules, AI automation, an agent, or a simpler process change.
 
+###
+
+Agree that before launch. MASS hands over notes so your team can run it, or supports it under a separate agreement. Our [n8n maintenance guide](https://mass.llc/n8n-workflow-maintenance) lists the checks that matter.
+
 Start with one workflow
 
 ## Make the repetitive work measurably smaller.

@@ -64,3 +64,6 @@
 - [n8n vs Zapier vs Make for a small business: how to choose](https://mass.llc/n8n-vs-zapier-vs-make)
 - [WhatsApp chatbot for a UAE business: Arabic, English and the official setup](https://mass.llc/whatsapp-chatbot-uae)
 - [AI voice agent for real estate: what it should handle and hand back](https://mass.llc/ai-voice-agent-real-estate)
+- [WhatsApp Business API charges in India: what changed in October 2026](https://mass.llc/whatsapp-business-api-charges-india)
+- [WhatsApp Business app and API on the same number: what you keep and what you lose](https://mass.llc/whatsapp-business-app-and-api-same-number)
+- [n8n workflow maintenance: how to catch silent failures, and who fixes them](https://mass.llc/n8n-workflow-maintenance)

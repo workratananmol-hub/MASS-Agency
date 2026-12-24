@@ -152,6 +152,18 @@ Usually the work that repeats daily and follows clear rules: enquiry replies, in
 
 Send a short brief through the [contact page](https://mass.llc/contact) or message MASS on WhatsApp. The first call maps the workflow, systems and data before any estimate.
 
+###
+
+They should always be able to. MASS builds a clear way to a person into every phone or WhatsApp agent, with a message or callback when nobody is free.
+
+###
+
+For simple call answering and messages, a ready-made plan is often the sensible first step. A built one makes sense when it must work with your own booking system, CRM or rules.
+
+###
+
+Check your own enquiries first. If customers already message you there, yes. If nearly everything comes by phone or email, start with those.
+
 Delivery note
 
 ## UK and Europe coverage. No invented local office.

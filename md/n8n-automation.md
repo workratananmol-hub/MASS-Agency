@@ -42,7 +42,7 @@ Who it suits
 
 ## Teams that outgrew one-off automations.
 
-MASS has built and delivered WhatsApp agents, AI voice agents and n8n workflow systems for client businesses. n8n is a good fit when workflows branch, touch several systems or must stay on your own server. Comparing tools? Read [n8n vs Zapier vs Make for a small business](https://mass.llc/n8n-vs-zapier-vs-make).
+MASS has built and delivered WhatsApp agents, AI voice agents and n8n workflow systems for client businesses. n8n is a good fit when workflows branch, touch several systems or must stay on your own server. Comparing tools? Read [n8n vs Zapier vs Make for a small business](https://mass.llc/n8n-vs-zapier-vs-make). Already running n8n? See [how to catch silent failures and who should fix them](https://mass.llc/n8n-workflow-maintenance).
 
 ### Growing Zapier or Make bills
 
@@ -139,6 +139,22 @@ Your team can, using the handover notes, or MASS can provide ongoing support und
 ###
 
 Yes. n8n can call language models, keep conversation state and use tools, and MASS uses it as the workflow layer behind [WhatsApp agents](https://mass.llc/whatsapp-ai-agent) and [voice agents](https://mass.llc/ai-voice-agent).
+
+###
+
+With a check outside n8n that expects a signal from each important workflow, and a check on the result itself. An error alert alone misses runs that never started. See our [n8n maintenance guide](https://mass.llc/n8n-workflow-maintenance).
+
+###
+
+Yes, after a review of what each workflow does, which logins it uses and what is broken. Then we agree what to repair, rebuild or switch off.
+
+###
+
+Yours. If the API keys belong to a freelancer or an agency, the workflow stops the day they remove them. MASS sets up credentials from your accounts before launch.
+
+###
+
+n8n lists partners on its own site, and freelancers and agencies such as MASS offer it too. Whoever you pick, ask to see how they handle errors and backups, and who owns the server.
 
 Next step
 
