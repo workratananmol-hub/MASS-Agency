@@ -154,6 +154,22 @@ Yes, for calls people expect, such as callbacks and appointment confirmations. C
 
 Your phone number, calendar, CRM, booking system or Google Sheets, where they offer an API or another supported integration path.
 
+###
+
+Some do. A short greeting, saying plainly that it is an AI and an early way to reach a person all help. MASS suggests starting with missed and after-hours calls, where the other option is voicemail.
+
+###
+
+Each turn has to be heard, understood, answered and spoken, and checking a calendar adds time. MASS tests response speed on real call scripts before launch.
+
+###
+
+We recommend it. It is honest, some places require it, and callers react worse when they find out later.
+
+###
+
+Usually the phone line and minutes, speech recognition, the AI model, the voice, and support. A per-minute price in an advert may leave some of these out, so ask for each one separately.
+
 Next step
 
 ## Start with the calls that repeat most.

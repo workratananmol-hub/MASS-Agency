@@ -61,7 +61,13 @@ Practical guides to AI receptionists, voice agents, WhatsApp chatbots and choosi
 
 21 December 2026 — Arabic and English, Meta rules, customer data and launch steps 21 December 2026](https://mass.llc/whatsapp-chatbot-uae) [![AI support agent visual](assets/blog/ai-support-agent.webp)12## AI Voice Agent for Real Estate: What It Should Handle, and What It Should Hand Back
 
-21 December 2026 — Listing calls, showings, handback rules, TCPA, recording and fair housing 21 December 2026](https://mass.llc/ai-voice-agent-real-estate)
+21 December 2026 — Listing calls, showings, handback rules, TCPA, recording and fair housing 21 December 2026](https://mass.llc/ai-voice-agent-real-estate) [![AI agent workflow visual](assets/blog/ai-agent-business.webp)13## WhatsApp Business API charges in India: what changed in October 2026
+
+24 December 2026 — What Meta charges for now, what is still free, and how to keep replies down 24 December 2026](https://mass.llc/whatsapp-business-api-charges-india) [![AI agent workflow visual](assets/blog/ai-agent-business.webp)14## WhatsApp Business app and API on the same number: what you keep and what you lose
+
+24 December 2026 — Meta coexistence: requirements, what switches off, and a safe way to connect 24 December 2026](https://mass.llc/whatsapp-business-app-and-api-same-number) [![Process automation network](assets/blog/process-automation.webp)15## n8n workflow maintenance: how to catch silent failures, and who fixes them
+
+24 December 2026 — Silent failures, a monthly checklist, and what to ask before you hand over access 24 December 2026](https://mass.llc/n8n-workflow-maintenance)
 
 ## Product and platforms
 

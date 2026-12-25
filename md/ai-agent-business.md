@@ -175,6 +175,14 @@ How long does an AI agent take to build?
 
 A narrow proof of value may take weeks; a dependable production workflow takes longer because integrations, permissions, evaluation, exception handling, and monitoring matter more than the initial demo.
 
+Should an AI agent act without asking anyone?
+
+For low-risk steps you can undo, such as tagging an email, it can. For money, customer promises or deleted data, keep a person's approval until you have a record of it getting those cases right.
+
+Can a business still run its own AI agent on WhatsApp?
+
+Yes, on the official WhatsApp Business Platform, for its own customers and services. Meta's limits are aimed at general AI assistants offered as the main product. See [how MASS sets up WhatsApp agents](https://mass.llc/whatsapp-ai-agent).
+
 Build this kind of system with MASS: [Agentic AI services](https://mass.llc/agentic-ai) or [AI automation services](https://mass.llc/ai-automation), for businesses in the [United States](https://mass.llc/usa), the [UAE](https://mass.llc/uae) and [India](https://mass.llc/india). Related: [support-agent design](https://mass.llc/ai-support-agent-80-percent) and [automation ROI](https://mass.llc/ai-automation-roi).
 
 **Sources:** [OpenAI: A practical guide to building agents](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/); [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework).

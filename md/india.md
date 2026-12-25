@@ -136,6 +136,22 @@ Usually, if the system exposes a supported API, export, webhook, database, or re
 
 Pricing is based on scope, complexity, integrations, timeline, and support rather than a country-specific rate card. See the [pricing guide](https://mass.llc/pricing) for what changes an estimate.
 
+###
+
+Since 1 October 2026, replies on the WhatsApp API are charged after 1,000 free ones a month per number. Meta publishes the rupee rates. Our guide explains [what counts and how to keep it down](https://mass.llc/whatsapp-business-api-charges-india).
+
+###
+
+It can work in Hindi, English and a mix of the two, and other languages are possible. Quality differs by language, so MASS tests each one on calls that sound like your customers before launch.
+
+###
+
+Often, if your account can pass leads out by API or email. The first message has to be an approved template, and it should go to people who asked to be contacted. After they reply, the agent can answer questions and pass serious buyers to you.
+
+###
+
+Ask if it includes the phone line, speech recognition, the AI model and the voice, and how part-minutes are counted. Compare the total for a normal call, not the headline rate.
+
 Delivery note
 
 ## Bengaluru, Hyderabad and Vijayawada. Remote everywhere else in India.

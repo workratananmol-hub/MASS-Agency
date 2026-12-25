@@ -109,6 +109,22 @@ Is an AI receptionist UK GDPR compliant?
 
 It can be set up to be. Compliance depends on what is recorded, where it is stored, how long it is kept and what your privacy notice says. We map that with you; MASS does not give legal advice.
 
+Should it answer every call, or only after hours?
+
+Start with missed and after-hours calls. You see how it handles real callers while your team still answers the main line, and you can widen it once you trust the summaries.
+
+Can it understand Scottish, Scouse or Geordie accents?
+
+Often, but not always, so test it with people who speak the way your callers do. For names, postcodes and phone numbers it should read the detail back and let the caller correct it.
+
+Does it know when to pass a call to a person?
+
+Only if the rules are set. We agree them with you: the caller asks for a person, sounds upset, repeats themselves, or raises something on your "never answer" list. If nobody picks up, it takes a message.
+
+Is it one more thing I have to look after?
+
+A little. Someone needs to update opening hours, prices and holiday closures, and read the summaries. If your closed days are wrong on the knowledge sheet, the receptionist will repeat the mistake.
+
 Work with MASS: [AI voice agents](https://mass.llc/ai-voice-agent), [WhatsApp AI agents](https://mass.llc/whatsapp-ai-agent) and [n8n automation](https://mass.llc/n8n-automation) for businesses in the [UK and Europe](https://mass.llc/uk). [Send MASS a brief](https://mass.llc/contact).
 
 **Related MASS guides:** [How to design an AI support agent with escalation](https://mass.llc/ai-support-agent-80-percent); [What to automate first](https://mass.llc/business-processes-automate-first).

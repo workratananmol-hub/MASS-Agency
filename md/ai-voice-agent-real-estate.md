@@ -108,6 +108,22 @@ How much does an AI voice agent cost?
 
 It depends on call volume, the phone provider, the AI model and how much it connects to. MASS scopes it from your call patterns before quoting.
 
+Do callers hang up when they hear an AI?
+
+Some do. It helps to say it is an AI in the first line, keep the greeting short and offer a person early. A caller who only wants you should be able to say so and be transferred or called back.
+
+What should I test before I put it on my listings?
+
+Call it yourself and interrupt it, change your mind halfway, ask about a property that has sold, and ask for a person. Then check what was written in the CRM and the calendar. Do this before the number goes on a sign.
+
+Why do some voice agents pause before they answer?
+
+The system has to hear the caller, work out an answer and turn it into speech, and looking something up adds time. A short pause is normal. Long gaps make people talk over it, so test the speed on real phone calls, not only in a browser.
+
+Is there a ChatGPT for real estate agents?
+
+ChatGPT and similar tools can help you draft listing text and emails. A voice agent is a different thing: it answers your phone, uses only the listing facts you approve, and books into your calendar.
+
 Work with MASS: [AI voice agents](https://mass.llc/ai-voice-agent), [WhatsApp AI agents](https://mass.llc/whatsapp-ai-agent) and [n8n automation](https://mass.llc/n8n-automation) for businesses in the [US](https://mass.llc/usa). [Send MASS a brief](https://mass.llc/contact).
 
 **Related MASS guides:** [AI receptionist for UK small businesses](https://mass.llc/ai-receptionist-uk); [How to design an AI support agent with escalation](https://mass.llc/ai-support-agent-80-percent).

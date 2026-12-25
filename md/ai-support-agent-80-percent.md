@@ -132,6 +132,18 @@ How do you stop an AI support agent from hallucinating?
 
 You cannot promise zero errors. Reduce them with grounded retrieval, output validation, narrow scope, deterministic tools, refusal when evidence is missing, evaluation, and human escalation.
 
+Why does our support agent give wrong answers when the AI model is good?
+
+Look at the help content first. If two articles disagree, or an old policy is still published, the agent can repeat the wrong one with confidence. Give each policy one owner and a review date.
+
+How do you stop it promising a refund it cannot give?
+
+Do not let the model decide. Put refunds, credits and account changes behind fixed rules or a person's approval, and have the agent say that it has passed the request on.
+
+When should it hand over to a person?
+
+When the customer asks, repeats the same problem, disputes a charge, or when the agent has no approved source for the answer. Pass on the conversation and what was tried, so the customer does not start again.
+
 Work with MASS: [agentic AI development](https://mass.llc/agentic-ai) and [AI automation services](https://mass.llc/ai-automation) for businesses in the [United States](https://mass.llc/usa), the [UAE](https://mass.llc/uae) and [India](https://mass.llc/india). [Send MASS a brief](https://mass.llc/contact).
 
 **Sources:** [OpenAI agent design guide](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/); [NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework).

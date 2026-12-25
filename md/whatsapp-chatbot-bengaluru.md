@@ -12,7 +12,7 @@ Your customers already message you on WhatsApp. This is what it takes to answer 
 
 **In this guide** [Business app or Business Platform](https://mass.llc/whatsapp-chatbot-bengaluru#app-api) [Menu chatbot or AI agent](https://mass.llc/whatsapp-chatbot-bengaluru#bot-agent) [Meta's rules](https://mass.llc/whatsapp-chatbot-bengaluru#rules) [What you pay for](https://mass.llc/whatsapp-chatbot-bengaluru#pay) [Launch steps](https://mass.llc/whatsapp-chatbot-bengaluru#steps) [Common uses](https://mass.llc/whatsapp-chatbot-bengaluru#uses) [FAQ](https://mass.llc/whatsapp-chatbot-bengaluru#faq)
 
-To automate replies on WhatsApp, a Bengaluru business needs the official WhatsApp Business Platform (the API), used directly through Meta's Cloud API or through an approved provider. The regular WhatsApp Business app cannot run a chatbot. On the platform, you reply freely within 24 hours of the customer's last message, and messages you start must use templates Meta has approved, sent only to people who opted in. MASS builds [WhatsApp AI agents](https://mass.llc/whatsapp-ai-agent) on that platform, with handover to your team.
+To automate replies on WhatsApp, a Bengaluru business needs the official WhatsApp Business Platform (the API), used directly through Meta's Cloud API or through an approved provider. The regular WhatsApp Business app cannot connect to a chatbot built around your own systems. On the platform, you can send free-form replies within 24 hours of the customer's last message, and messages you start must use templates Meta has approved, sent only to people who opted in. MASS builds [WhatsApp AI agents](https://mass.llc/whatsapp-ai-agent) on that platform, with handover to your team.
 
 ## WhatsApp Business app or WhatsApp Business Platform
 
@@ -44,7 +44,7 @@ Manual broadcasts
 
 Approved templates to opted-in customers
 
-If your number is in use on the Business app today, ask your provider how it will be moved or connected before you start, so you do not lose chat history you need.
+If your number is in use on the Business app today, you may not have to give the app up. See [how the app and the API work on the same number](https://mass.llc/whatsapp-business-app-and-api-same-number), and ask your provider how they will connect it before you start.
 
 ## Menu chatbot or AI agent
 
@@ -54,7 +54,7 @@ Whichever you choose, the agent should say when it does not know, and hand the c
 
 ## Meta's rules that shape the design
 
--   **The 24-hour window.** After a customer messages you, you can reply freely for 24 hours. After that, you can only send an approved template.
+-   **The 24-hour window.** After a customer messages you, you can send free-form replies for 24 hours. After that, you can only send an approved template.
 -   **Templates need approval.** Reminders, confirmations and follow-ups are written as templates and approved by Meta before use.
 -   **Opt-in comes first.** Only send business-started messages to people who agreed to hear from you on WhatsApp.
 -   **Business verification.** Meta asks you to verify your business in Meta Business Manager to lift sending limits.
@@ -63,7 +63,7 @@ Whichever you choose, the agent should say when it does not know, and hand the c
 
 We do not publish prices here because they depend on your volumes and setup, but the costs come from four places, and it helps to know them before talking to any provider:
 
-1.  **Meta's charges** for template messages, which vary by message type and country. Meta publishes its current rates for India.
+1.  **Meta's charges** for each message you send, which vary by message type and country. Since 1 October 2026 this includes ordinary replies, after 1,000 free ones a month per number. See [WhatsApp API charges in India](https://mass.llc/whatsapp-business-api-charges-india).
 2.  **A provider's fee**, if you use an approved provider instead of the Cloud API directly.
 3.  **The build**: conversation design, knowledge, connections to your systems and testing.
 4.  **Running costs**: the AI model, any server for [n8n](https://mass.llc/n8n-automation) workflows, and someone keeping the knowledge up to date.
@@ -92,7 +92,7 @@ MASS meets clients in person in Bengaluru first, then Hyderabad and Vijayawada, 
 
 Can I run a chatbot on the normal WhatsApp Business app?
 
-No. The app supports a greeting, an away message and quick replies. A chatbot or AI agent needs the WhatsApp Business Platform, used through Meta's Cloud API or an approved provider.
+Not one built around your own systems. The app has a greeting, an away message and quick replies, and Meta offers its own AI agent in the app to selected businesses in some countries. A chatbot connected to your calendar, CRM or orders needs the WhatsApp Business Platform.
 
 Do I need a green tick to use the WhatsApp API?
 
@@ -113,6 +113,22 @@ AI agents can reply in several languages. We test each language you need on real
 Do you work with businesses outside Bengaluru?
 
 Yes. MASS meets clients in person in Bengaluru, Hyderabad and Vijayawada and works remotely with businesses in the rest of India, the UK, the UAE and the US.
+
+Is the WhatsApp Business API free in India?
+
+Not fully. Each phone number gets 1,000 free replies a month. Since 1 October 2026 Meta charges for replies after that, and templates are charged from the first one. See [WhatsApp API charges in India](https://mass.llc/whatsapp-business-api-charges-india).
+
+Can I keep the WhatsApp Business app on my phone and add a chatbot?
+
+Yes, in most cases. Meta allows the app and the API on one number through an approved provider. Read [what you keep and what you lose](https://mass.llc/whatsapp-business-app-and-api-same-number) first.
+
+Can I use a cheaper tool that automates my normal WhatsApp?
+
+We advise against it. Tools that control a normal WhatsApp account instead of using the official platform break WhatsApp's terms, and the number can be banned. If that number is on your board and your bills, the risk is not worth the saving.
+
+Can I message a list of old customer numbers?
+
+Only the people who agreed to hear from you on WhatsApp, and only with an approved template. Having the number from an old bill or an exhibition is not the same as consent.
 
 Work with MASS: [WhatsApp AI agents](https://mass.llc/whatsapp-ai-agent), [AI voice agents](https://mass.llc/ai-voice-agent) and [n8n automation](https://mass.llc/n8n-automation) for businesses in [Bengaluru, Hyderabad, Vijayawada and across India](https://mass.llc/india). [Send MASS a brief](https://mass.llc/contact).
 

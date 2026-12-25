@@ -42,7 +42,7 @@ Who it suits
 
 ## Businesses where customers already message on WhatsApp.
 
-MASS has built and delivered WhatsApp agents, AI voice agents and n8n workflow systems for client businesses. It suits businesses that get the same questions every day. Read [how the official WhatsApp setup works for a Bengaluru business](https://mass.llc/whatsapp-chatbot-bengaluru), or [for a UAE business in Arabic and English](https://mass.llc/whatsapp-chatbot-uae).
+MASS has built and delivered WhatsApp agents, AI voice agents and n8n workflow systems for client businesses. It suits businesses that get the same questions every day. Read [how the official WhatsApp setup works for a Bengaluru business](https://mass.llc/whatsapp-chatbot-bengaluru), or [for a UAE business in Arabic and English](https://mass.llc/whatsapp-chatbot-uae). Already on the app? See [how to use the app and the API on one number](https://mass.llc/whatsapp-business-app-and-api-same-number).
 
 ### Clinics and healthcare providers
 
@@ -153,6 +153,22 @@ Usually, if the system has an API, webhook or export. MASS checks the integratio
 ###
 
 Message MASS on [WhatsApp](https://wa.me/917483509091) or send a brief through the [contact page](https://mass.llc/contact).
+
+###
+
+Not for a business answering its own customers. Meta's [terms](https://www.whatsapp.com/legal/business-solution-terms) stop AI companies from offering a general AI assistant as the main product on the platform, outside certain countries. MASS keeps each agent to your services, bookings and orders.
+
+###
+
+Yes, after the first 1,000 replies a month for each phone number. This started on 1 October 2026. A well-designed agent says things in one message instead of four. See [how the charges work](https://mass.llc/whatsapp-business-api-charges-india).
+
+###
+
+In most cases, yes. Your team types in the app and the agent works through the API. Some app features switch off, so read [what changes](https://mass.llc/whatsapp-business-app-and-api-same-number) before connecting.
+
+###
+
+Any business number can be restricted if it breaks the rules or many people block it. Using the official platform, messaging only people who opted in and handing over to a person when asked all lower the risk. Nobody can promise it will never happen.
 
 Next step
 

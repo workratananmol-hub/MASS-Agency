@@ -130,6 +130,14 @@ Yes, when the work belongs together. MASS can build the public experience and th
 
 Projects are scoped against the actual work rather than a universal package. See the [pricing and engagement guide](https://mass.llc/pricing) for the factors MASS includes in an estimate.
 
+###
+
+Only with the right consent. The FCC treats AI-generated voices as artificial voices under the TCPA, so prior consent is needed, and written consent for marketing calls. Check your case with counsel. Our [real estate voice agent guide](https://mass.llc/ai-voice-agent-real-estate) covers the main rules.
+
+###
+
+It depends on the workflow, the systems it connects to, the review steps and the support you want. There are also running costs for AI models and hosting. MASS scopes the work before quoting, and the [pricing guide](https://mass.llc/pricing) lists what changes an estimate.
+
 Delivery note
 
 ## U.S. headquarters. International delivery discipline.

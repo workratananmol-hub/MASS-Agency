@@ -130,6 +130,14 @@ It can be scoped when required. Bilingual delivery needs approved translations, 
 
 MASS maps the client’s requirements for data access, storage, vendors, approvals, and infrastructure, then designs the technical system around those approved constraints. MASS does not substitute for legal or compliance counsel.
 
+###
+
+It is when the same task repeats every day, such as enquiry replies, maintenance requests or payment reminders, and someone can check the results. For a few tasks a week, a template or a simple rule is cheaper.
+
+###
+
+Yes. Since 1 October 2026 Meta charges for replies after the first 1,000 a month per number. See [what is charged and what is still free](https://mass.llc/whatsapp-business-api-charges-india). The same rules apply in the UAE, at the rate for each customer's country.
+
 Delivery note
 
 ## UAE service coverage. No invented local-office signal.
